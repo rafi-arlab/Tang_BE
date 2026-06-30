@@ -3,10 +3,10 @@
   "context": {
     "snapshot": {
       "start": {
-        "startTime": 1782801707468
+        "startTime": 1782829738475
       },
       "end": {
-        "endTime": 1782829331103
+        "endTime": 1782830211735
       }
     }
   },
@@ -2873,6 +2873,357 @@
                             }
                           }
                         ]
+                      },
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "7d6e6ee0-857b-bb84-3320-5a3d7f0f672c",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "hint"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "ScreenTransform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "004329ef-a9c7-e124-0edb-4a2a01079185",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Screen Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "horizontalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "LEFT",
+                                "RIGHT",
+                                "LEFT_AND_FIXED",
+                                "RIGHT_AND_FIXED",
+                                "LEFT_AND_RIGHT",
+                                "INVALID"
+                              ]
+                            },
+                            "verticalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "BOTTOM",
+                                "TOP",
+                                "BOTTOM_AND_FIXED",
+                                "TOP_AND_FIXED",
+                                "BOTTOM_AND_TOP",
+                                "INVALID"
+                              ]
+                            },
+                            "offsets": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": -125,
+                                "y": 125,
+                                "z": -297.222,
+                                "w": 147.222
+                              }
+                            },
+                            "anchoredPosition": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0,
+                                "y": -75
+                              }
+                            },
+                            "sizeDelta": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 250,
+                                "y": 444.444
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "rotation": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "scale": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 1,
+                                "y": 1
+                              }
+                            },
+                            "pixelsPerUnit": {
+                              "type": "Number",
+                              "data": 32
+                            },
+                            "anchors": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5,
+                                "z": 0.5,
+                                "w": 0.5
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "17009076-2c8f-0a3e-ec28-2886e7471db0",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "sharedMaterial": {
+                              "type": "Material",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000132"
+                              }
+                            },
+                            "texture": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "fd387358-960b-b98e-43c7-5d5ed0c92e05"
+                              }
+                            },
+                            "segTex": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "undefined"
+                              }
+                            },
+                            "segBlendMode": {
+                              "type": "Enum",
+                              "data": "NORMAL",
+                              "options": [
+                                "DISABLED",
+                                "NORMAL",
+                                "MULTIPLY",
+                                "SCREEN",
+                                "AVERAGE",
+                                "LINEAR_DODGE_HARD",
+                                "ALPHA_PREMULTIPLY",
+                                "GLASS",
+                                "TRANSMISSION",
+                                "COLOR_BURN",
+                                "LINEAR_BURN",
+                                "COLOR_DODGE",
+                                "OVERLAY",
+                                "SOFT_LIGHT",
+                                "HARD_LIGHT",
+                                "VIVID_LIGHT",
+                                "LINEAR_LIGHT",
+                                "PIN_LIGHT",
+                                "HARD_MIX",
+                                "DIFFERENCE",
+                                "EXCLUSION",
+                                "DISSOLVE",
+                                "DARKER_COLOR",
+                                "LIGHTER_COLOR",
+                                "SUBTRACT",
+                                "DIVIDE",
+                                "HUE",
+                                "SATURATION",
+                                "COLOR",
+                                "LUMINOSITY",
+                                "COLORED_GLASS",
+                                "ALPHA_TEST",
+                                "LINEAR_DODGE",
+                                "DARKEN",
+                                "LIGHTEN",
+                                "MULTIPLY_SOFT",
+                                "SCREEN_SOFT",
+                                "AVERAGE_SOFT",
+                                "FROM_SHADER",
+                                "NORMAL_LEGACY",
+                                "TRANSPARENT_LEGACY",
+                                "COLORED_GLASS_LEGACY",
+                                "GLASS_LEGACY",
+                                "DARKEN_LEGACY",
+                                "MULTIPLY_LEGACY",
+                                "COLOR_BURN_LEGACY",
+                                "LIGHTEN_LEGACY",
+                                "SCREEN_LEGACY",
+                                "COLOR_DODGE_LEGACY",
+                                "LINEAR_DODGE_LEGACY",
+                                "OVERLAY_LEGACY",
+                                "SOFT_LIGHT_LEGACY",
+                                "DIFFERENCE_LEGACY",
+                                "EXCLUSION_LEGACY",
+                                "PARTICLE_ADD_LEGACY",
+                                "PARTICLE_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                                "GAN_TRANSPARENT_LEGACY",
+                                "PREMULTIPLY_ALPHA_LEGACY",
+                                "FACEMASK_ADD"
+                              ]
+                            },
+                            "segRadius": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "segSoftness": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "blendMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Darken",
+                                "Multiply",
+                                "ColorBurn",
+                                "LinearBurn",
+                                "Lighten",
+                                "Screen",
+                                "ColorDodge",
+                                "LinearDodge",
+                                "Overlay",
+                                "SoftLight",
+                                "HardLight",
+                                "VividLight",
+                                "LinearLight",
+                                "PinLight",
+                                "HardMix",
+                                "Difference",
+                                "Exclusion"
+                              ]
+                            },
+                            "opacity": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "color": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "size": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 10,
+                                "y": 10
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "flipX": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "flipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "drawMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Tiled",
+                                "Filled",
+                                "Ellipse"
+                              ]
+                            },
+                            "stretchMode": {
+                              "type": "Enum",
+                              "data": "Fit",
+                              "options": [
+                                "Fit",
+                                "FitWidth",
+                                "FitHeight",
+                                "Stretch",
+                                "Fill",
+                                "FillAndCut"
+                              ]
+                            },
+                            "filledType": {
+                              "type": "Enum",
+                              "data": "Horizontal",
+                              "options": [
+                                "Horizontal",
+                                "Vertical",
+                                "Radial"
+                              ]
+                            },
+                            "startPoint": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "filledRange": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseX": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseY": {
+                              "type": "Number",
+                              "data": 1
+                            }
+                          }
+                        ]
                       }
                     ],
                     "components": [
@@ -3424,6 +3775,33 @@
             {
               "guid": {
                 "type": "Guid",
+                "data": "dbd42476-f30b-1259-cf04-366f9704cc53",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "Fade Out"
+              },
+              "type": {
+                "type": "String",
+                "data": "VSSubgraph",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Fade Out\\Fade Out.ssubgraph",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.1.0",
+                "readonly": true
+              },
+              "subAssets": []
+            },
+            {
+              "guid": {
+                "type": "Guid",
                 "data": "d6aba73d-4bce-4236-063e-d33abdceb1d7",
                 "readonly": true
               },
@@ -3731,6 +4109,399 @@
               "artifactFileSize": {
                 "type": "Number",
                 "data": 41134
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "fd387358-960b-b98e-43c7-5d5ed0c92e05",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "hint (1)"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\hint (1).png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 325
+              },
+              "height": {
+                "type": "Number",
+                "data": 120
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 5076
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "9e33b23b-887e-de86-00f6-faf142523935",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "hint (2)"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\hint (2).png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 325
+              },
+              "height": {
+                "type": "Number",
+                "data": 120
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 5076
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "fa08928e-397a-ed02-da69-faa5611139b9",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "hint (3)"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\hint (3).png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 325
+              },
+              "height": {
+                "type": "Number",
+                "data": 120
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 5076
               },
               "assetType": {
                 "type": "String",
@@ -4352,7 +5123,7 @@
             {
               "guid": {
                 "type": "Guid",
-                "data": "81a5ba98-5039-6d56-2942-7cdfb12804c6",
+                "data": "d87a748b-9153-8046-ae0c-efc4b73fb81a",
                 "readonly": true
               },
               "name": {
@@ -4497,7 +5268,7 @@
             {
               "guid": {
                 "type": "Guid",
-                "data": "70668493-873d-a97f-97d3-c3999b76e9b3",
+                "data": "b4e366cd-8707-2742-7603-214b1239f222",
                 "readonly": true
               },
               "name": {
@@ -4642,6 +5413,251 @@
           ]
         },
         "subCommands": []
+      }
+    },
+    {
+      "actionId": "c048907b-61d1-f14e-8915-9174c417ceb6",
+      "actionType": "do",
+      "source": "API",
+      "commands": {
+        "name": "AddSceneObjectByConfig",
+        "data": {
+          "input": {
+            "id": "HeadTracker"
+          },
+          "output": {
+            "guid": {
+              "type": "Guid",
+              "data": "653e88db-da78-c96a-5c02-98f0500cdf44",
+              "readonly": true
+            },
+            "name": {
+              "type": "String",
+              "data": "Head"
+            },
+            "visible": {
+              "type": "Boolean",
+              "data": true
+            },
+            "children": [],
+            "components": [
+              {
+                "type": {
+                  "type": "String",
+                  "data": "Transform",
+                  "readonly": true
+                },
+                "guid": {
+                  "type": "Guid",
+                  "data": "0c18aec8-e9c0-ad76-a219-1e73ce440a40",
+                  "readonly": true
+                },
+                "name": {
+                  "type": "String",
+                  "data": "Transform",
+                  "readonly": true
+                },
+                "version": {
+                  "type": "Version",
+                  "data": "0.1.0",
+                  "readonly": true
+                },
+                "enabled": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "localPosition": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                },
+                "localScale": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                },
+                "eulerAngle": {
+                  "type": "Vector3f",
+                  "data": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  }
+                }
+              },
+              {
+                "type": {
+                  "type": "String",
+                  "data": "MeshRenderer",
+                  "readonly": true
+                },
+                "guid": {
+                  "type": "Guid",
+                  "data": "24e9ff08-4bad-3f22-38ec-874cb1b4139d",
+                  "readonly": true
+                },
+                "name": {
+                  "type": "String",
+                  "data": "Mesh Renderer",
+                  "readonly": true
+                },
+                "version": {
+                  "type": "Version",
+                  "data": "0.2.0",
+                  "readonly": true
+                },
+                "enabled": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "mesh": {
+                  "type": "Mesh",
+                  "data": {
+                    "guid": "00000000-0000-0000-0000-000000000708"
+                  }
+                },
+                "sharedMaterials": {
+                  "type": "Array",
+                  "data": [
+                    {
+                      "type": "Material",
+                      "data": {
+                        "guid": "00000000-0000-0000-0000-000000000071"
+                      }
+                    }
+                  ]
+                },
+                "shadowMode": {
+                  "type": "Enum",
+                  "data": "NONE",
+                  "options": [
+                    "Caster",
+                    "Receiver",
+                    "NONE"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "subCommands": [
+          {
+            "name": "AddSceneObject",
+            "data": {
+              "input": {
+                "parent": "696de755-65c7-78ab-f694-d3947738730f",
+                "type": "Transform",
+                "name": "Face Binding"
+              }
+            },
+            "subCommands": [
+              {
+                "name": "AddComponent",
+                "data": {
+                  "input": {
+                    "sceneObject": "5dfc35bb-0010-45bf-a871-59a75edaa12c",
+                    "type": "Transform"
+                  }
+                },
+                "subCommands": []
+              }
+            ]
+          },
+          {
+            "name": "AddComponent",
+            "data": {
+              "input": {
+                "sceneObject": "5dfc35bb-0010-45bf-a871-59a75edaa12c",
+                "type": "FaceBindingV2JS"
+              }
+            },
+            "subCommands": []
+          },
+          {
+            "name": "AddSceneObject",
+            "data": {
+              "input": {
+                "parent": "5dfc35bb-0010-45bf-a871-59a75edaa12c",
+                "type": "Transform",
+                "name": "Head Tracker"
+              }
+            },
+            "subCommands": [
+              {
+                "name": "AddComponent",
+                "data": {
+                  "input": {
+                    "sceneObject": "653e88db-da78-c96a-5c02-98f0500cdf44",
+                    "type": "Transform"
+                  }
+                },
+                "subCommands": []
+              }
+            ]
+          },
+          {
+            "name": "AddComponent",
+            "data": {
+              "input": {
+                "sceneObject": "653e88db-da78-c96a-5c02-98f0500cdf44",
+                "type": "MeshRenderer"
+              }
+            },
+            "subCommands": [
+              {
+                "name": "SetComponent",
+                "data": {
+                  "input": {
+                    "guid": "24e9ff08-4bad-3f22-38ec-874cb1b4139d",
+                    "properties": [
+                      {
+                        "property": "mesh",
+                        "value": {
+                          "type": "Mesh",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000708"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "subCommands": []
+              },
+              {
+                "name": "SetComponent",
+                "data": {
+                  "input": {
+                    "guid": "24e9ff08-4bad-3f22-38ec-874cb1b4139d",
+                    "properties": [
+                      {
+                        "property": "sharedMaterials",
+                        "value": {
+                          "type": "Array",
+                          "data": [
+                            {
+                              "type": "Material",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000071"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                "subCommands": []
+              }
+            ]
+          }
+        ]
       }
     }
   ]
