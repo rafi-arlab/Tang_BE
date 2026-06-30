@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "2a8e1350-3bd3-8bfa-c7d0-16414ffc2df2",
+      "b": ""
+    },
+    "extraType": "ResItemVSSubgraph",
+    "name": "NumberState",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7293732841232302082",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7293732841232302082\\NumberState.ssubgraph",
+    "references": [],
+    "combinedWithNodeLibary": true,
+    "assetID": "7293732841232302082"
+  }
+]

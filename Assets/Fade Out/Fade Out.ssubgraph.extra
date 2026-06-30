@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "dbd42476-f30b-1259-cf04-366f9704cc53",
+      "b": ""
+    },
+    "extraType": "ResItemVSSubgraph",
+    "name": "Fade Out",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7429568200557477905",
+    "resourceFilePath": "C:\\Users\\rafi_\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\EHpackage\\7429568200557477905\\Fade Out.ssubgraph",
+    "references": [],
+    "combinedWithNodeLibary": true,
+    "assetID": "7429568200557477905"
+  }
+]

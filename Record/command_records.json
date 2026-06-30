@@ -1,0 +1,4648 @@
+{
+  "version": "0.0.1",
+  "context": {
+    "snapshot": {
+      "start": {
+        "startTime": 1782801707468
+      },
+      "end": {
+        "endTime": 1782829331103
+      }
+    }
+  },
+  "records": [
+    {
+      "actionId": "GetScene",
+      "actionType": "do",
+      "source": "Command",
+      "commands": {
+        "name": "GetScene",
+        "data": {
+          "output": {
+            "renderGroups": [
+              {
+                "guid": {
+                  "type": "Guid",
+                  "data": "ae2d2b2d-8da7-b292-5548-4c34d2b72c83",
+                  "readonly": true
+                },
+                "name": {
+                  "type": "String",
+                  "data": "General"
+                },
+                "type": {
+                  "type": "String",
+                  "data": "Utility",
+                  "readonly": true
+                },
+                "enabled": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "hierarchySorting": {
+                  "type": "Boolean",
+                  "data": false
+                },
+                "sceneObjects": [
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "a1451e9d-7cd2-bdba-b397-52854e9f04a4",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "EffectController"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "2e47ce51-1ea1-da49-014f-36ceee7df734",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "localPosition": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        },
+                        "localScale": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          }
+                        },
+                        "eulerAngle": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      },
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "ComponentGraph",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "8b40ac61-7b8a-68d8-dff3-f63382ea4cd5",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "EffectController",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.2.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "resItemComponentGraph": {
+                          "type": "ResItemComponentGraph",
+                          "data": {
+                            "guid": "d6aba73d-4bce-4236-063e-d33abdceb1d7"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "2a9aa24f-c1c8-ca4e-e007-18d84f652d0b",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "Lighting"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "fb0c78f6-abbb-4fe0-b9b3-f5c647c870f5",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "localPosition": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        },
+                        "localScale": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          }
+                        },
+                        "eulerAngle": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "13e28fe9-cc9e-ccff-edaa-33e5ad08dfb8",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "Audio"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "b847ddac-7475-12a9-7f97-6464e679bb64",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Audio Player"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Transform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "3ae60144-43b3-52d4-63e8-7a993108abcf",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "localPosition": {
+                              "type": "Vector3f",
+                              "data": {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                              }
+                            },
+                            "localScale": {
+                              "type": "Vector3f",
+                              "data": {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                              }
+                            },
+                            "eulerAngle": {
+                              "type": "Vector3f",
+                              "data": {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "AudioComponent",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "cc958b88-98f6-529f-0552-cc4ef6a4bcab",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Audio Player",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.2.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "resourcePath": {
+                              "type": "String",
+                              "data": ""
+                            },
+                            "audioRef": {
+                              "type": "AudioAsset",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000080"
+                              }
+                            },
+                            "playMode": {
+                              "type": "Enum",
+                              "data": "ONCE",
+                              "options": [
+                                "ONCE",
+                                "LOOP",
+                                "INFINITE"
+                              ]
+                            },
+                            "audioType": {
+                              "type": "undefined",
+                              "data": "undefined"
+                            },
+                            "loopCount": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "autoPlay": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "mute": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "volume": {
+                              "type": "Number",
+                              "data": 100
+                            },
+                            "isMobilePreview": {
+                              "type": "Boolean",
+                              "data": false
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "b1a45031-ee03-7b35-883d-a95421f49f40",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "localPosition": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        },
+                        "localScale": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          }
+                        },
+                        "eulerAngle": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "guid": {
+                  "type": "Guid",
+                  "data": "4609afab-8ae3-28c8-60d7-c3fa8a65a305",
+                  "readonly": true
+                },
+                "name": {
+                  "type": "String",
+                  "data": "Orthographic Background"
+                },
+                "type": {
+                  "type": "String",
+                  "data": "Foreground",
+                  "readonly": true
+                },
+                "enabled": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "hierarchySorting": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "sceneObjects": [
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "e89ac6bf-afde-0258-1374-89b797375139",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "Main"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "3fc7adaa-d985-c055-80ae-484fa863fd2b",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "localPosition": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 40
+                          }
+                        },
+                        "localScale": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          }
+                        },
+                        "eulerAngle": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      },
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "2d867d5a-c974-a06a-0b19-3d6effe14878",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.4.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "renderLayer": {
+                          "type": "LayerSet",
+                          "data": {
+                            "hexadecimal": 1
+                          }
+                        },
+                        "enableMask": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "maskTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "1c423d74-da6f-ae90-774d-cc64b3af2c53"
+                          }
+                        },
+                        "physicalFovy": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "fov": {
+                          "type": "Number",
+                          "data": 60
+                        },
+                        "clearColor": {
+                          "type": "Color",
+                          "data": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 1
+                          }
+                        },
+                        "clearType": {
+                          "type": "Enum",
+                          "data": "DEPTH",
+                          "options": [
+                            "COLOR_DEPTH",
+                            "COLOR",
+                            "DONT",
+                            "DEPTH",
+                            "DEPTH_STENCIL",
+                            "COLOR_DEPTH_STENCIL",
+                            "STENCIL",
+                            "COLOR_STENCIL",
+                            "TEXTURE",
+                            "TEXTURE_DEPTH"
+                          ]
+                        },
+                        "cameraType": {
+                          "type": "Enum",
+                          "data": "ORTHO",
+                          "options": [
+                            "PERSPECTIVE",
+                            "ORTHO"
+                          ]
+                        },
+                        "orthoHeight": {
+                          "type": "Number",
+                          "data": 20
+                        },
+                        "far": {
+                          "type": "Number",
+                          "data": 1000
+                        },
+                        "near": {
+                          "type": "Number",
+                          "data": 0.1
+                        },
+                        "inputTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "renderTexture": {
+                          "type": "RenderTexture",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000009"
+                          }
+                        },
+                        "depthRenderTexture": {
+                          "type": "DrawTexture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "viewport": {
+                          "type": "Rect",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 1,
+                            "height": 1
+                          }
+                        },
+                        "renderOrder": {
+                          "type": "Number",
+                          "data": 0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "guid": {
+                  "type": "Guid",
+                  "data": "873b1ac2-72ef-d7da-87f7-fdc6a75b68ac",
+                  "readonly": true
+                },
+                "name": {
+                  "type": "String",
+                  "data": "Perspective Background"
+                },
+                "type": {
+                  "type": "String",
+                  "data": "Utility",
+                  "readonly": true
+                },
+                "enabled": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "hierarchySorting": {
+                  "type": "Boolean",
+                  "data": false
+                },
+                "sceneObjects": [
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "9baa39a1-99dd-68c7-f365-ef9fb4e1cf1c",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "Main Camera"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "131eee15-64bf-4bea-a12e-b1016d0e5d2a",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "localPosition": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 40
+                          }
+                        },
+                        "localScale": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          }
+                        },
+                        "eulerAngle": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      },
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "8f8f8437-a9a9-74f5-a884-8d54dcd4d0d9",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.4.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "renderLayer": {
+                          "type": "LayerSet",
+                          "data": {
+                            "hexadecimal": 1
+                          }
+                        },
+                        "enableMask": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "maskTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "1c423d74-da6f-ae90-774d-cc64b3af2c53"
+                          }
+                        },
+                        "physicalFovy": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "fov": {
+                          "type": "Number",
+                          "data": 60
+                        },
+                        "clearColor": {
+                          "type": "Color",
+                          "data": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 1
+                          }
+                        },
+                        "clearType": {
+                          "type": "Enum",
+                          "data": "DEPTH",
+                          "options": [
+                            "COLOR_DEPTH",
+                            "COLOR",
+                            "DONT",
+                            "DEPTH",
+                            "DEPTH_STENCIL",
+                            "COLOR_DEPTH_STENCIL",
+                            "STENCIL",
+                            "COLOR_STENCIL",
+                            "TEXTURE",
+                            "TEXTURE_DEPTH"
+                          ]
+                        },
+                        "cameraType": {
+                          "type": "Enum",
+                          "data": "PERSPECTIVE",
+                          "options": [
+                            "PERSPECTIVE",
+                            "ORTHO"
+                          ]
+                        },
+                        "orthoHeight": {
+                          "type": "Number",
+                          "data": 1
+                        },
+                        "far": {
+                          "type": "Number",
+                          "data": 1000
+                        },
+                        "near": {
+                          "type": "Number",
+                          "data": 0.1
+                        },
+                        "inputTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "renderTexture": {
+                          "type": "RenderTexture",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000009"
+                          }
+                        },
+                        "depthRenderTexture": {
+                          "type": "DrawTexture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "viewport": {
+                          "type": "Rect",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 1,
+                            "height": 1
+                          }
+                        },
+                        "renderOrder": {
+                          "type": "Number",
+                          "data": 0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "guid": {
+                  "type": "Guid",
+                  "data": "696de755-65c7-78ab-f694-d3947738730f",
+                  "readonly": true
+                },
+                "name": {
+                  "type": "String",
+                  "data": "Perspective Foreground"
+                },
+                "type": {
+                  "type": "String",
+                  "data": "Utility",
+                  "readonly": true
+                },
+                "enabled": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "hierarchySorting": {
+                  "type": "Boolean",
+                  "data": false
+                },
+                "sceneObjects": [
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "a3918c56-e5e2-3c84-e35e-a53611572a91",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "Main Camera"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "05ced5ff-09bd-79a1-dbf7-802da5f0ff74",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "localPosition": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 40
+                          }
+                        },
+                        "localScale": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          }
+                        },
+                        "eulerAngle": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      },
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "557e73e2-cd6c-240d-0dfa-199aee59d0ba",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.4.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "renderLayer": {
+                          "type": "LayerSet",
+                          "data": {
+                            "hexadecimal": 1
+                          }
+                        },
+                        "enableMask": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "maskTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000802"
+                          }
+                        },
+                        "physicalFovy": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "fov": {
+                          "type": "Number",
+                          "data": 60
+                        },
+                        "clearColor": {
+                          "type": "Color",
+                          "data": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 1
+                          }
+                        },
+                        "clearType": {
+                          "type": "Enum",
+                          "data": "DEPTH",
+                          "options": [
+                            "COLOR_DEPTH",
+                            "COLOR",
+                            "DONT",
+                            "DEPTH",
+                            "DEPTH_STENCIL",
+                            "COLOR_DEPTH_STENCIL",
+                            "STENCIL",
+                            "COLOR_STENCIL",
+                            "TEXTURE",
+                            "TEXTURE_DEPTH"
+                          ]
+                        },
+                        "cameraType": {
+                          "type": "Enum",
+                          "data": "PERSPECTIVE",
+                          "options": [
+                            "PERSPECTIVE",
+                            "ORTHO"
+                          ]
+                        },
+                        "orthoHeight": {
+                          "type": "Number",
+                          "data": 1
+                        },
+                        "far": {
+                          "type": "Number",
+                          "data": 1000
+                        },
+                        "near": {
+                          "type": "Number",
+                          "data": 0.1
+                        },
+                        "inputTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "renderTexture": {
+                          "type": "RenderTexture",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000009"
+                          }
+                        },
+                        "depthRenderTexture": {
+                          "type": "DrawTexture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "viewport": {
+                          "type": "Rect",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 1,
+                            "height": 1
+                          }
+                        },
+                        "renderOrder": {
+                          "type": "Number",
+                          "data": 0
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "guid": {
+                  "type": "Guid",
+                  "data": "8effe795-20ac-1cf2-3f30-d145d2646229",
+                  "readonly": true
+                },
+                "name": {
+                  "type": "String",
+                  "data": "Orthographic Foreground"
+                },
+                "type": {
+                  "type": "String",
+                  "data": "Foreground",
+                  "readonly": true
+                },
+                "enabled": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "hierarchySorting": {
+                  "type": "Boolean",
+                  "data": true
+                },
+                "sceneObjects": [
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "20540419-d401-10fd-7460-84cb29b25521",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "Main"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "0e55ca58-81d3-8a35-c5d1-770520cbc50e",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Screen Image"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "ScreenTransform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "c129f45e-16a7-e26e-373d-4b5af6d385b1",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Screen Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "horizontalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "LEFT",
+                                "RIGHT",
+                                "LEFT_AND_FIXED",
+                                "RIGHT_AND_FIXED",
+                                "LEFT_AND_RIGHT",
+                                "INVALID"
+                              ]
+                            },
+                            "verticalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "BOTTOM",
+                                "TOP",
+                                "BOTTOM_AND_FIXED",
+                                "TOP_AND_FIXED",
+                                "BOTTOM_AND_TOP",
+                                "INVALID"
+                              ]
+                            },
+                            "offsets": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": -275,
+                                "y": -25,
+                                "z": -422.222,
+                                "w": 22.222
+                              }
+                            },
+                            "anchoredPosition": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": -150,
+                                "y": -200
+                              }
+                            },
+                            "sizeDelta": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 250,
+                                "y": 444.444
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "rotation": {
+                              "type": "Number",
+                              "data": 345
+                            },
+                            "scale": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 1,
+                                "y": 1
+                              }
+                            },
+                            "pixelsPerUnit": {
+                              "type": "Number",
+                              "data": 32
+                            },
+                            "anchors": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5,
+                                "z": 0.5,
+                                "w": 0.5
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "d24c5c08-e2e9-2cca-1167-fbea391b83eb",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "sharedMaterial": {
+                              "type": "Material",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000132"
+                              }
+                            },
+                            "texture": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "75a368aa-8c31-8e5f-0d05-9d7c7f9d9a1a"
+                              }
+                            },
+                            "segTex": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "undefined"
+                              }
+                            },
+                            "segBlendMode": {
+                              "type": "Enum",
+                              "data": "NORMAL",
+                              "options": [
+                                "DISABLED",
+                                "NORMAL",
+                                "MULTIPLY",
+                                "SCREEN",
+                                "AVERAGE",
+                                "LINEAR_DODGE_HARD",
+                                "ALPHA_PREMULTIPLY",
+                                "GLASS",
+                                "TRANSMISSION",
+                                "COLOR_BURN",
+                                "LINEAR_BURN",
+                                "COLOR_DODGE",
+                                "OVERLAY",
+                                "SOFT_LIGHT",
+                                "HARD_LIGHT",
+                                "VIVID_LIGHT",
+                                "LINEAR_LIGHT",
+                                "PIN_LIGHT",
+                                "HARD_MIX",
+                                "DIFFERENCE",
+                                "EXCLUSION",
+                                "DISSOLVE",
+                                "DARKER_COLOR",
+                                "LIGHTER_COLOR",
+                                "SUBTRACT",
+                                "DIVIDE",
+                                "HUE",
+                                "SATURATION",
+                                "COLOR",
+                                "LUMINOSITY",
+                                "COLORED_GLASS",
+                                "ALPHA_TEST",
+                                "LINEAR_DODGE",
+                                "DARKEN",
+                                "LIGHTEN",
+                                "MULTIPLY_SOFT",
+                                "SCREEN_SOFT",
+                                "AVERAGE_SOFT",
+                                "FROM_SHADER",
+                                "NORMAL_LEGACY",
+                                "TRANSPARENT_LEGACY",
+                                "COLORED_GLASS_LEGACY",
+                                "GLASS_LEGACY",
+                                "DARKEN_LEGACY",
+                                "MULTIPLY_LEGACY",
+                                "COLOR_BURN_LEGACY",
+                                "LIGHTEN_LEGACY",
+                                "SCREEN_LEGACY",
+                                "COLOR_DODGE_LEGACY",
+                                "LINEAR_DODGE_LEGACY",
+                                "OVERLAY_LEGACY",
+                                "SOFT_LIGHT_LEGACY",
+                                "DIFFERENCE_LEGACY",
+                                "EXCLUSION_LEGACY",
+                                "PARTICLE_ADD_LEGACY",
+                                "PARTICLE_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                                "GAN_TRANSPARENT_LEGACY",
+                                "PREMULTIPLY_ALPHA_LEGACY",
+                                "FACEMASK_ADD"
+                              ]
+                            },
+                            "segRadius": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "segSoftness": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "blendMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Darken",
+                                "Multiply",
+                                "ColorBurn",
+                                "LinearBurn",
+                                "Lighten",
+                                "Screen",
+                                "ColorDodge",
+                                "LinearDodge",
+                                "Overlay",
+                                "SoftLight",
+                                "HardLight",
+                                "VividLight",
+                                "LinearLight",
+                                "PinLight",
+                                "HardMix",
+                                "Difference",
+                                "Exclusion"
+                              ]
+                            },
+                            "opacity": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "color": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "size": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 10,
+                                "y": 10
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "flipX": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "flipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "drawMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Tiled",
+                                "Filled",
+                                "Ellipse"
+                              ]
+                            },
+                            "stretchMode": {
+                              "type": "Enum",
+                              "data": "Fit",
+                              "options": [
+                                "Fit",
+                                "FitWidth",
+                                "FitHeight",
+                                "Stretch",
+                                "Fill",
+                                "FillAndCut"
+                              ]
+                            },
+                            "filledType": {
+                              "type": "Enum",
+                              "data": "Horizontal",
+                              "options": [
+                                "Horizontal",
+                                "Vertical",
+                                "Radial"
+                              ]
+                            },
+                            "startPoint": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "filledRange": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseX": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseY": {
+                              "type": "Number",
+                              "data": 1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "38a8a2f1-d8fb-25a4-defd-f2780ca11b71",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Screen Image (1)"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "ScreenTransform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "c73dc6d2-36a0-387d-70db-5415c6c42670",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Screen Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "horizontalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "LEFT",
+                                "RIGHT",
+                                "LEFT_AND_FIXED",
+                                "RIGHT_AND_FIXED",
+                                "LEFT_AND_RIGHT",
+                                "INVALID"
+                              ]
+                            },
+                            "verticalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "BOTTOM",
+                                "TOP",
+                                "BOTTOM_AND_FIXED",
+                                "TOP_AND_FIXED",
+                                "BOTTOM_AND_TOP",
+                                "INVALID"
+                              ]
+                            },
+                            "offsets": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": -236.273,
+                                "y": -236.273,
+                                "z": -344.219,
+                                "w": -344.219
+                              }
+                            },
+                            "anchoredPosition": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": -236.273,
+                                "y": -344.219
+                              }
+                            },
+                            "sizeDelta": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "rotation": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "scale": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 1,
+                                "y": 1
+                              }
+                            },
+                            "pixelsPerUnit": {
+                              "type": "Number",
+                              "data": 32
+                            },
+                            "anchors": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5,
+                                "z": 0.5,
+                                "w": 0.5
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "4e2dca88-0226-89d5-d5b4-2da02008952d",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "sharedMaterial": {
+                              "type": "Material",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000132"
+                              }
+                            },
+                            "texture": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "a315b343-a4e7-4b16-f826-71975da82568"
+                              }
+                            },
+                            "segTex": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "undefined"
+                              }
+                            },
+                            "segBlendMode": {
+                              "type": "Enum",
+                              "data": "NORMAL",
+                              "options": [
+                                "DISABLED",
+                                "NORMAL",
+                                "MULTIPLY",
+                                "SCREEN",
+                                "AVERAGE",
+                                "LINEAR_DODGE_HARD",
+                                "ALPHA_PREMULTIPLY",
+                                "GLASS",
+                                "TRANSMISSION",
+                                "COLOR_BURN",
+                                "LINEAR_BURN",
+                                "COLOR_DODGE",
+                                "OVERLAY",
+                                "SOFT_LIGHT",
+                                "HARD_LIGHT",
+                                "VIVID_LIGHT",
+                                "LINEAR_LIGHT",
+                                "PIN_LIGHT",
+                                "HARD_MIX",
+                                "DIFFERENCE",
+                                "EXCLUSION",
+                                "DISSOLVE",
+                                "DARKER_COLOR",
+                                "LIGHTER_COLOR",
+                                "SUBTRACT",
+                                "DIVIDE",
+                                "HUE",
+                                "SATURATION",
+                                "COLOR",
+                                "LUMINOSITY",
+                                "COLORED_GLASS",
+                                "ALPHA_TEST",
+                                "LINEAR_DODGE",
+                                "DARKEN",
+                                "LIGHTEN",
+                                "MULTIPLY_SOFT",
+                                "SCREEN_SOFT",
+                                "AVERAGE_SOFT",
+                                "FROM_SHADER",
+                                "NORMAL_LEGACY",
+                                "TRANSPARENT_LEGACY",
+                                "COLORED_GLASS_LEGACY",
+                                "GLASS_LEGACY",
+                                "DARKEN_LEGACY",
+                                "MULTIPLY_LEGACY",
+                                "COLOR_BURN_LEGACY",
+                                "LIGHTEN_LEGACY",
+                                "SCREEN_LEGACY",
+                                "COLOR_DODGE_LEGACY",
+                                "LINEAR_DODGE_LEGACY",
+                                "OVERLAY_LEGACY",
+                                "SOFT_LIGHT_LEGACY",
+                                "DIFFERENCE_LEGACY",
+                                "EXCLUSION_LEGACY",
+                                "PARTICLE_ADD_LEGACY",
+                                "PARTICLE_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                                "GAN_TRANSPARENT_LEGACY",
+                                "PREMULTIPLY_ALPHA_LEGACY",
+                                "FACEMASK_ADD"
+                              ]
+                            },
+                            "segRadius": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "segSoftness": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "blendMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Darken",
+                                "Multiply",
+                                "ColorBurn",
+                                "LinearBurn",
+                                "Lighten",
+                                "Screen",
+                                "ColorDodge",
+                                "LinearDodge",
+                                "Overlay",
+                                "SoftLight",
+                                "HardLight",
+                                "VividLight",
+                                "LinearLight",
+                                "PinLight",
+                                "HardMix",
+                                "Difference",
+                                "Exclusion"
+                              ]
+                            },
+                            "opacity": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "color": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "size": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 10,
+                                "y": 10
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "flipX": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "flipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "drawMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Tiled",
+                                "Filled",
+                                "Ellipse"
+                              ]
+                            },
+                            "stretchMode": {
+                              "type": "Enum",
+                              "data": "Fit",
+                              "options": [
+                                "Fit",
+                                "FitWidth",
+                                "FitHeight",
+                                "Stretch",
+                                "Fill",
+                                "FillAndCut"
+                              ]
+                            },
+                            "filledType": {
+                              "type": "Enum",
+                              "data": "Horizontal",
+                              "options": [
+                                "Horizontal",
+                                "Vertical",
+                                "Radial"
+                              ]
+                            },
+                            "startPoint": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "filledRange": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseX": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseY": {
+                              "type": "Number",
+                              "data": 1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "fc40ee6e-a491-0dba-327c-a0dabb3a32e4",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Screen Image (2)"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "ScreenTransform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "2429535b-486b-5d49-cac5-49369f70bf52",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Screen Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "horizontalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "LEFT",
+                                "RIGHT",
+                                "LEFT_AND_FIXED",
+                                "RIGHT_AND_FIXED",
+                                "LEFT_AND_RIGHT",
+                                "INVALID"
+                              ]
+                            },
+                            "verticalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "BOTTOM",
+                                "TOP",
+                                "BOTTOM_AND_FIXED",
+                                "TOP_AND_FIXED",
+                                "BOTTOM_AND_TOP",
+                                "INVALID"
+                              ]
+                            },
+                            "offsets": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 260,
+                                "y": 260,
+                                "z": 0,
+                                "w": 0
+                              }
+                            },
+                            "anchoredPosition": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 260,
+                                "y": 0
+                              }
+                            },
+                            "sizeDelta": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "rotation": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "scale": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 1,
+                                "y": 1
+                              }
+                            },
+                            "pixelsPerUnit": {
+                              "type": "Number",
+                              "data": 32
+                            },
+                            "anchors": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5,
+                                "z": 0.5,
+                                "w": 0.5
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "50deb375-205f-6042-e5ac-e5ec675e878a",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "sharedMaterial": {
+                              "type": "Material",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000132"
+                              }
+                            },
+                            "texture": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "9b5a2969-b8d1-0d5d-e30f-8404013f012b"
+                              }
+                            },
+                            "segTex": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "undefined"
+                              }
+                            },
+                            "segBlendMode": {
+                              "type": "Enum",
+                              "data": "NORMAL",
+                              "options": [
+                                "DISABLED",
+                                "NORMAL",
+                                "MULTIPLY",
+                                "SCREEN",
+                                "AVERAGE",
+                                "LINEAR_DODGE_HARD",
+                                "ALPHA_PREMULTIPLY",
+                                "GLASS",
+                                "TRANSMISSION",
+                                "COLOR_BURN",
+                                "LINEAR_BURN",
+                                "COLOR_DODGE",
+                                "OVERLAY",
+                                "SOFT_LIGHT",
+                                "HARD_LIGHT",
+                                "VIVID_LIGHT",
+                                "LINEAR_LIGHT",
+                                "PIN_LIGHT",
+                                "HARD_MIX",
+                                "DIFFERENCE",
+                                "EXCLUSION",
+                                "DISSOLVE",
+                                "DARKER_COLOR",
+                                "LIGHTER_COLOR",
+                                "SUBTRACT",
+                                "DIVIDE",
+                                "HUE",
+                                "SATURATION",
+                                "COLOR",
+                                "LUMINOSITY",
+                                "COLORED_GLASS",
+                                "ALPHA_TEST",
+                                "LINEAR_DODGE",
+                                "DARKEN",
+                                "LIGHTEN",
+                                "MULTIPLY_SOFT",
+                                "SCREEN_SOFT",
+                                "AVERAGE_SOFT",
+                                "FROM_SHADER",
+                                "NORMAL_LEGACY",
+                                "TRANSPARENT_LEGACY",
+                                "COLORED_GLASS_LEGACY",
+                                "GLASS_LEGACY",
+                                "DARKEN_LEGACY",
+                                "MULTIPLY_LEGACY",
+                                "COLOR_BURN_LEGACY",
+                                "LIGHTEN_LEGACY",
+                                "SCREEN_LEGACY",
+                                "COLOR_DODGE_LEGACY",
+                                "LINEAR_DODGE_LEGACY",
+                                "OVERLAY_LEGACY",
+                                "SOFT_LIGHT_LEGACY",
+                                "DIFFERENCE_LEGACY",
+                                "EXCLUSION_LEGACY",
+                                "PARTICLE_ADD_LEGACY",
+                                "PARTICLE_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                                "GAN_TRANSPARENT_LEGACY",
+                                "PREMULTIPLY_ALPHA_LEGACY",
+                                "FACEMASK_ADD"
+                              ]
+                            },
+                            "segRadius": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "segSoftness": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "blendMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Darken",
+                                "Multiply",
+                                "ColorBurn",
+                                "LinearBurn",
+                                "Lighten",
+                                "Screen",
+                                "ColorDodge",
+                                "LinearDodge",
+                                "Overlay",
+                                "SoftLight",
+                                "HardLight",
+                                "VividLight",
+                                "LinearLight",
+                                "PinLight",
+                                "HardMix",
+                                "Difference",
+                                "Exclusion"
+                              ]
+                            },
+                            "opacity": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "color": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "size": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 10,
+                                "y": 10
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "flipX": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "flipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "drawMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Tiled",
+                                "Filled",
+                                "Ellipse"
+                              ]
+                            },
+                            "stretchMode": {
+                              "type": "Enum",
+                              "data": "Fit",
+                              "options": [
+                                "Fit",
+                                "FitWidth",
+                                "FitHeight",
+                                "Stretch",
+                                "Fill",
+                                "FillAndCut"
+                              ]
+                            },
+                            "filledType": {
+                              "type": "Enum",
+                              "data": "Horizontal",
+                              "options": [
+                                "Horizontal",
+                                "Vertical",
+                                "Radial"
+                              ]
+                            },
+                            "startPoint": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "filledRange": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseX": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseY": {
+                              "type": "Number",
+                              "data": 1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "aad74d6f-b6a8-4e93-de31-3a32d140d7c3",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Screen Image (3)"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "ScreenTransform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "37c18cf2-c425-6bf0-2b80-f6dbc87095dc",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Screen Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "horizontalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "LEFT",
+                                "RIGHT",
+                                "LEFT_AND_FIXED",
+                                "RIGHT_AND_FIXED",
+                                "LEFT_AND_RIGHT",
+                                "INVALID"
+                              ]
+                            },
+                            "verticalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "BOTTOM",
+                                "TOP",
+                                "BOTTOM_AND_FIXED",
+                                "TOP_AND_FIXED",
+                                "BOTTOM_AND_TOP",
+                                "INVALID"
+                              ]
+                            },
+                            "offsets": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 205.415,
+                                "y": 205.415,
+                                "z": 462.222,
+                                "w": 462.222
+                              }
+                            },
+                            "anchoredPosition": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 205.415,
+                                "y": 462.222
+                              }
+                            },
+                            "sizeDelta": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "rotation": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "scale": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 1,
+                                "y": 1
+                              }
+                            },
+                            "pixelsPerUnit": {
+                              "type": "Number",
+                              "data": 32
+                            },
+                            "anchors": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5,
+                                "z": 0.5,
+                                "w": 0.5
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "799eb542-5891-bd36-3c6c-6774826d3c48",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "sharedMaterial": {
+                              "type": "Material",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000132"
+                              }
+                            },
+                            "texture": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "a315b343-a4e7-4b16-f826-71975da82568"
+                              }
+                            },
+                            "segTex": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "undefined"
+                              }
+                            },
+                            "segBlendMode": {
+                              "type": "Enum",
+                              "data": "NORMAL",
+                              "options": [
+                                "DISABLED",
+                                "NORMAL",
+                                "MULTIPLY",
+                                "SCREEN",
+                                "AVERAGE",
+                                "LINEAR_DODGE_HARD",
+                                "ALPHA_PREMULTIPLY",
+                                "GLASS",
+                                "TRANSMISSION",
+                                "COLOR_BURN",
+                                "LINEAR_BURN",
+                                "COLOR_DODGE",
+                                "OVERLAY",
+                                "SOFT_LIGHT",
+                                "HARD_LIGHT",
+                                "VIVID_LIGHT",
+                                "LINEAR_LIGHT",
+                                "PIN_LIGHT",
+                                "HARD_MIX",
+                                "DIFFERENCE",
+                                "EXCLUSION",
+                                "DISSOLVE",
+                                "DARKER_COLOR",
+                                "LIGHTER_COLOR",
+                                "SUBTRACT",
+                                "DIVIDE",
+                                "HUE",
+                                "SATURATION",
+                                "COLOR",
+                                "LUMINOSITY",
+                                "COLORED_GLASS",
+                                "ALPHA_TEST",
+                                "LINEAR_DODGE",
+                                "DARKEN",
+                                "LIGHTEN",
+                                "MULTIPLY_SOFT",
+                                "SCREEN_SOFT",
+                                "AVERAGE_SOFT",
+                                "FROM_SHADER",
+                                "NORMAL_LEGACY",
+                                "TRANSPARENT_LEGACY",
+                                "COLORED_GLASS_LEGACY",
+                                "GLASS_LEGACY",
+                                "DARKEN_LEGACY",
+                                "MULTIPLY_LEGACY",
+                                "COLOR_BURN_LEGACY",
+                                "LIGHTEN_LEGACY",
+                                "SCREEN_LEGACY",
+                                "COLOR_DODGE_LEGACY",
+                                "LINEAR_DODGE_LEGACY",
+                                "OVERLAY_LEGACY",
+                                "SOFT_LIGHT_LEGACY",
+                                "DIFFERENCE_LEGACY",
+                                "EXCLUSION_LEGACY",
+                                "PARTICLE_ADD_LEGACY",
+                                "PARTICLE_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                                "GAN_TRANSPARENT_LEGACY",
+                                "PREMULTIPLY_ALPHA_LEGACY",
+                                "FACEMASK_ADD"
+                              ]
+                            },
+                            "segRadius": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "segSoftness": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "blendMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Darken",
+                                "Multiply",
+                                "ColorBurn",
+                                "LinearBurn",
+                                "Lighten",
+                                "Screen",
+                                "ColorDodge",
+                                "LinearDodge",
+                                "Overlay",
+                                "SoftLight",
+                                "HardLight",
+                                "VividLight",
+                                "LinearLight",
+                                "PinLight",
+                                "HardMix",
+                                "Difference",
+                                "Exclusion"
+                              ]
+                            },
+                            "opacity": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "color": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "size": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 10,
+                                "y": 10
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "flipX": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "flipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "drawMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Tiled",
+                                "Filled",
+                                "Ellipse"
+                              ]
+                            },
+                            "stretchMode": {
+                              "type": "Enum",
+                              "data": "Fit",
+                              "options": [
+                                "Fit",
+                                "FitWidth",
+                                "FitHeight",
+                                "Stretch",
+                                "Fill",
+                                "FillAndCut"
+                              ]
+                            },
+                            "filledType": {
+                              "type": "Enum",
+                              "data": "Horizontal",
+                              "options": [
+                                "Horizontal",
+                                "Vertical",
+                                "Radial"
+                              ]
+                            },
+                            "startPoint": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "filledRange": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseX": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseY": {
+                              "type": "Number",
+                              "data": 1
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "guid": {
+                          "type": "Guid",
+                          "data": "af3f0d65-a305-78e2-bf3d-baaee90a1f06",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Screen Image (4)"
+                        },
+                        "visible": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "children": [],
+                        "components": [
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "ScreenTransform",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "c9a6a365-d5ce-3e3d-cee1-9695508708f6",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Screen Transform",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "horizontalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "LEFT",
+                                "RIGHT",
+                                "LEFT_AND_FIXED",
+                                "RIGHT_AND_FIXED",
+                                "LEFT_AND_RIGHT",
+                                "INVALID"
+                              ]
+                            },
+                            "verticalConstraint": {
+                              "type": "Enum",
+                              "data": "FIXED",
+                              "options": [
+                                "STRETCH",
+                                "FIXED",
+                                "BOTTOM",
+                                "TOP",
+                                "BOTTOM_AND_FIXED",
+                                "TOP_AND_FIXED",
+                                "BOTTOM_AND_TOP",
+                                "INVALID"
+                              ]
+                            },
+                            "offsets": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": -268.908,
+                                "y": -268.908,
+                                "z": 201.681,
+                                "w": 201.681
+                              }
+                            },
+                            "anchoredPosition": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": -268.908,
+                                "y": 201.681
+                              }
+                            },
+                            "sizeDelta": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "rotation": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "scale": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 1,
+                                "y": 1
+                              }
+                            },
+                            "pixelsPerUnit": {
+                              "type": "Number",
+                              "data": 32
+                            },
+                            "anchors": {
+                              "type": "Vector4f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5,
+                                "z": 0.5,
+                                "w": 0.5
+                              }
+                            }
+                          },
+                          {
+                            "type": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "guid": {
+                              "type": "Guid",
+                              "data": "a336d4d1-789e-6650-fa1f-ad2db7bac452",
+                              "readonly": true
+                            },
+                            "name": {
+                              "type": "String",
+                              "data": "Image",
+                              "readonly": true
+                            },
+                            "version": {
+                              "type": "Version",
+                              "data": "0.1.0",
+                              "readonly": true
+                            },
+                            "enabled": {
+                              "type": "Boolean",
+                              "data": true
+                            },
+                            "sharedMaterial": {
+                              "type": "Material",
+                              "data": {
+                                "guid": "00000000-0000-0000-0000-000000000132"
+                              }
+                            },
+                            "texture": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "9b5a2969-b8d1-0d5d-e30f-8404013f012b"
+                              }
+                            },
+                            "segTex": {
+                              "type": "Texture",
+                              "data": {
+                                "guid": "undefined"
+                              }
+                            },
+                            "segBlendMode": {
+                              "type": "Enum",
+                              "data": "NORMAL",
+                              "options": [
+                                "DISABLED",
+                                "NORMAL",
+                                "MULTIPLY",
+                                "SCREEN",
+                                "AVERAGE",
+                                "LINEAR_DODGE_HARD",
+                                "ALPHA_PREMULTIPLY",
+                                "GLASS",
+                                "TRANSMISSION",
+                                "COLOR_BURN",
+                                "LINEAR_BURN",
+                                "COLOR_DODGE",
+                                "OVERLAY",
+                                "SOFT_LIGHT",
+                                "HARD_LIGHT",
+                                "VIVID_LIGHT",
+                                "LINEAR_LIGHT",
+                                "PIN_LIGHT",
+                                "HARD_MIX",
+                                "DIFFERENCE",
+                                "EXCLUSION",
+                                "DISSOLVE",
+                                "DARKER_COLOR",
+                                "LIGHTER_COLOR",
+                                "SUBTRACT",
+                                "DIVIDE",
+                                "HUE",
+                                "SATURATION",
+                                "COLOR",
+                                "LUMINOSITY",
+                                "COLORED_GLASS",
+                                "ALPHA_TEST",
+                                "LINEAR_DODGE",
+                                "DARKEN",
+                                "LIGHTEN",
+                                "MULTIPLY_SOFT",
+                                "SCREEN_SOFT",
+                                "AVERAGE_SOFT",
+                                "FROM_SHADER",
+                                "NORMAL_LEGACY",
+                                "TRANSPARENT_LEGACY",
+                                "COLORED_GLASS_LEGACY",
+                                "GLASS_LEGACY",
+                                "DARKEN_LEGACY",
+                                "MULTIPLY_LEGACY",
+                                "COLOR_BURN_LEGACY",
+                                "LIGHTEN_LEGACY",
+                                "SCREEN_LEGACY",
+                                "COLOR_DODGE_LEGACY",
+                                "LINEAR_DODGE_LEGACY",
+                                "OVERLAY_LEGACY",
+                                "SOFT_LIGHT_LEGACY",
+                                "DIFFERENCE_LEGACY",
+                                "EXCLUSION_LEGACY",
+                                "PARTICLE_ADD_LEGACY",
+                                "PARTICLE_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                                "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                                "GAN_TRANSPARENT_LEGACY",
+                                "PREMULTIPLY_ALPHA_LEGACY",
+                                "FACEMASK_ADD"
+                              ]
+                            },
+                            "segRadius": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "segSoftness": {
+                              "type": "Number",
+                              "data": 0.5
+                            },
+                            "blendMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Darken",
+                                "Multiply",
+                                "ColorBurn",
+                                "LinearBurn",
+                                "Lighten",
+                                "Screen",
+                                "ColorDodge",
+                                "LinearDodge",
+                                "Overlay",
+                                "SoftLight",
+                                "HardLight",
+                                "VividLight",
+                                "LinearLight",
+                                "PinLight",
+                                "HardMix",
+                                "Difference",
+                                "Exclusion"
+                              ]
+                            },
+                            "opacity": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "color": {
+                              "type": "Color",
+                              "data": {
+                                "r": 1,
+                                "g": 1,
+                                "b": 1,
+                                "a": 1
+                              }
+                            },
+                            "size": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 10,
+                                "y": 10
+                              }
+                            },
+                            "pivot": {
+                              "type": "Vector2f",
+                              "data": {
+                                "x": 0.5,
+                                "y": 0.5
+                              }
+                            },
+                            "flipX": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "flipY": {
+                              "type": "Boolean",
+                              "data": false
+                            },
+                            "drawMode": {
+                              "type": "Enum",
+                              "data": "Normal",
+                              "options": [
+                                "Normal",
+                                "Tiled",
+                                "Filled",
+                                "Ellipse"
+                              ]
+                            },
+                            "stretchMode": {
+                              "type": "Enum",
+                              "data": "Fit",
+                              "options": [
+                                "Fit",
+                                "FitWidth",
+                                "FitHeight",
+                                "Stretch",
+                                "Fill",
+                                "FillAndCut"
+                              ]
+                            },
+                            "filledType": {
+                              "type": "Enum",
+                              "data": "Horizontal",
+                              "options": [
+                                "Horizontal",
+                                "Vertical",
+                                "Radial"
+                              ]
+                            },
+                            "startPoint": {
+                              "type": "Number",
+                              "data": 0
+                            },
+                            "filledRange": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseX": {
+                              "type": "Number",
+                              "data": 1
+                            },
+                            "ellipseY": {
+                              "type": "Number",
+                              "data": 1
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "2656c00b-13aa-799c-8a34-1702174bec4f",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "localPosition": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 40
+                          }
+                        },
+                        "localScale": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 1,
+                            "y": 1,
+                            "z": 1
+                          }
+                        },
+                        "eulerAngle": {
+                          "type": "Vector3f",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      },
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "3aca7677-e370-d82b-ca45-8c3a2f2dfd30",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Camera",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.4.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "renderLayer": {
+                          "type": "LayerSet",
+                          "data": {
+                            "hexadecimal": 1
+                          }
+                        },
+                        "enableMask": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "maskTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000802"
+                          }
+                        },
+                        "physicalFovy": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "fov": {
+                          "type": "Number",
+                          "data": 60
+                        },
+                        "clearColor": {
+                          "type": "Color",
+                          "data": {
+                            "r": 0,
+                            "g": 0,
+                            "b": 0,
+                            "a": 1
+                          }
+                        },
+                        "clearType": {
+                          "type": "Enum",
+                          "data": "DEPTH",
+                          "options": [
+                            "COLOR_DEPTH",
+                            "COLOR",
+                            "DONT",
+                            "DEPTH",
+                            "DEPTH_STENCIL",
+                            "COLOR_DEPTH_STENCIL",
+                            "STENCIL",
+                            "COLOR_STENCIL",
+                            "TEXTURE",
+                            "TEXTURE_DEPTH"
+                          ]
+                        },
+                        "cameraType": {
+                          "type": "Enum",
+                          "data": "ORTHO",
+                          "options": [
+                            "PERSPECTIVE",
+                            "ORTHO"
+                          ]
+                        },
+                        "orthoHeight": {
+                          "type": "Number",
+                          "data": 20
+                        },
+                        "far": {
+                          "type": "Number",
+                          "data": 1000
+                        },
+                        "near": {
+                          "type": "Number",
+                          "data": 0.1
+                        },
+                        "inputTexture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "renderTexture": {
+                          "type": "RenderTexture",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000009"
+                          }
+                        },
+                        "depthRenderTexture": {
+                          "type": "DrawTexture",
+                          "data": {
+                            "guid": "null"
+                          }
+                        },
+                        "viewport": {
+                          "type": "Rect",
+                          "data": {
+                            "x": 0,
+                            "y": 0,
+                            "width": 1,
+                            "height": 1
+                          }
+                        },
+                        "renderOrder": {
+                          "type": "Number",
+                          "data": 0
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "guid": {
+                      "type": "Guid",
+                      "data": "72e16bdc-27e9-9a9c-e025-6dfbeb1243fb",
+                      "readonly": true
+                    },
+                    "name": {
+                      "type": "String",
+                      "data": "Logo"
+                    },
+                    "visible": {
+                      "type": "Boolean",
+                      "data": true
+                    },
+                    "children": [],
+                    "components": [
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "ScreenTransform",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "f6cea47e-a3ff-f6c7-280e-efadcb5d3759",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Screen Transform",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "horizontalConstraint": {
+                          "type": "Enum",
+                          "data": "FIXED",
+                          "options": [
+                            "STRETCH",
+                            "FIXED",
+                            "LEFT",
+                            "RIGHT",
+                            "LEFT_AND_FIXED",
+                            "RIGHT_AND_FIXED",
+                            "LEFT_AND_RIGHT",
+                            "INVALID"
+                          ]
+                        },
+                        "verticalConstraint": {
+                          "type": "Enum",
+                          "data": "FIXED",
+                          "options": [
+                            "STRETCH",
+                            "FIXED",
+                            "BOTTOM",
+                            "TOP",
+                            "BOTTOM_AND_FIXED",
+                            "TOP_AND_FIXED",
+                            "BOTTOM_AND_TOP",
+                            "INVALID"
+                          ]
+                        },
+                        "offsets": {
+                          "type": "Vector4f",
+                          "data": {
+                            "x": 25,
+                            "y": 275,
+                            "z": -325,
+                            "w": -75
+                          }
+                        },
+                        "anchoredPosition": {
+                          "type": "Vector2f",
+                          "data": {
+                            "x": 150,
+                            "y": -200
+                          }
+                        },
+                        "sizeDelta": {
+                          "type": "Vector2f",
+                          "data": {
+                            "x": 250,
+                            "y": 250
+                          }
+                        },
+                        "pivot": {
+                          "type": "Vector2f",
+                          "data": {
+                            "x": 0.5,
+                            "y": 0.5
+                          }
+                        },
+                        "rotation": {
+                          "type": "Number",
+                          "data": 0
+                        },
+                        "scale": {
+                          "type": "Vector2f",
+                          "data": {
+                            "x": 1,
+                            "y": 1
+                          }
+                        },
+                        "pixelsPerUnit": {
+                          "type": "Number",
+                          "data": 32
+                        },
+                        "anchors": {
+                          "type": "Vector4f",
+                          "data": {
+                            "x": 0.5,
+                            "y": 0.5,
+                            "z": 0.5,
+                            "w": 0.5
+                          }
+                        }
+                      },
+                      {
+                        "type": {
+                          "type": "String",
+                          "data": "Image",
+                          "readonly": true
+                        },
+                        "guid": {
+                          "type": "Guid",
+                          "data": "7a7951b0-f720-5491-02a6-d464aa36c98b",
+                          "readonly": true
+                        },
+                        "name": {
+                          "type": "String",
+                          "data": "Image",
+                          "readonly": true
+                        },
+                        "version": {
+                          "type": "Version",
+                          "data": "0.1.0",
+                          "readonly": true
+                        },
+                        "enabled": {
+                          "type": "Boolean",
+                          "data": true
+                        },
+                        "sharedMaterial": {
+                          "type": "Material",
+                          "data": {
+                            "guid": "00000000-0000-0000-0000-000000000132"
+                          }
+                        },
+                        "texture": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "9548e5a6-8fd8-68f0-d3a0-fee0977dce12"
+                          }
+                        },
+                        "segTex": {
+                          "type": "Texture",
+                          "data": {
+                            "guid": "undefined"
+                          }
+                        },
+                        "segBlendMode": {
+                          "type": "Enum",
+                          "data": "NORMAL",
+                          "options": [
+                            "DISABLED",
+                            "NORMAL",
+                            "MULTIPLY",
+                            "SCREEN",
+                            "AVERAGE",
+                            "LINEAR_DODGE_HARD",
+                            "ALPHA_PREMULTIPLY",
+                            "GLASS",
+                            "TRANSMISSION",
+                            "COLOR_BURN",
+                            "LINEAR_BURN",
+                            "COLOR_DODGE",
+                            "OVERLAY",
+                            "SOFT_LIGHT",
+                            "HARD_LIGHT",
+                            "VIVID_LIGHT",
+                            "LINEAR_LIGHT",
+                            "PIN_LIGHT",
+                            "HARD_MIX",
+                            "DIFFERENCE",
+                            "EXCLUSION",
+                            "DISSOLVE",
+                            "DARKER_COLOR",
+                            "LIGHTER_COLOR",
+                            "SUBTRACT",
+                            "DIVIDE",
+                            "HUE",
+                            "SATURATION",
+                            "COLOR",
+                            "LUMINOSITY",
+                            "COLORED_GLASS",
+                            "ALPHA_TEST",
+                            "LINEAR_DODGE",
+                            "DARKEN",
+                            "LIGHTEN",
+                            "MULTIPLY_SOFT",
+                            "SCREEN_SOFT",
+                            "AVERAGE_SOFT",
+                            "FROM_SHADER",
+                            "NORMAL_LEGACY",
+                            "TRANSPARENT_LEGACY",
+                            "COLORED_GLASS_LEGACY",
+                            "GLASS_LEGACY",
+                            "DARKEN_LEGACY",
+                            "MULTIPLY_LEGACY",
+                            "COLOR_BURN_LEGACY",
+                            "LIGHTEN_LEGACY",
+                            "SCREEN_LEGACY",
+                            "COLOR_DODGE_LEGACY",
+                            "LINEAR_DODGE_LEGACY",
+                            "OVERLAY_LEGACY",
+                            "SOFT_LIGHT_LEGACY",
+                            "DIFFERENCE_LEGACY",
+                            "EXCLUSION_LEGACY",
+                            "PARTICLE_ADD_LEGACY",
+                            "PARTICLE_NORMAL_LEGACY",
+                            "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                            "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                            "GAN_TRANSPARENT_LEGACY",
+                            "PREMULTIPLY_ALPHA_LEGACY",
+                            "FACEMASK_ADD"
+                          ]
+                        },
+                        "segRadius": {
+                          "type": "Number",
+                          "data": 0.5
+                        },
+                        "segSoftness": {
+                          "type": "Number",
+                          "data": 0.5
+                        },
+                        "blendMode": {
+                          "type": "Enum",
+                          "data": "Normal",
+                          "options": [
+                            "Normal",
+                            "Darken",
+                            "Multiply",
+                            "ColorBurn",
+                            "LinearBurn",
+                            "Lighten",
+                            "Screen",
+                            "ColorDodge",
+                            "LinearDodge",
+                            "Overlay",
+                            "SoftLight",
+                            "HardLight",
+                            "VividLight",
+                            "LinearLight",
+                            "PinLight",
+                            "HardMix",
+                            "Difference",
+                            "Exclusion"
+                          ]
+                        },
+                        "opacity": {
+                          "type": "Number",
+                          "data": 1
+                        },
+                        "color": {
+                          "type": "Color",
+                          "data": {
+                            "r": 1,
+                            "g": 1,
+                            "b": 1,
+                            "a": 1
+                          }
+                        },
+                        "size": {
+                          "type": "Vector2f",
+                          "data": {
+                            "x": 10,
+                            "y": 10
+                          }
+                        },
+                        "pivot": {
+                          "type": "Vector2f",
+                          "data": {
+                            "x": 0.5,
+                            "y": 0.5
+                          }
+                        },
+                        "flipX": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "flipY": {
+                          "type": "Boolean",
+                          "data": false
+                        },
+                        "drawMode": {
+                          "type": "Enum",
+                          "data": "Normal",
+                          "options": [
+                            "Normal",
+                            "Tiled",
+                            "Filled",
+                            "Ellipse"
+                          ]
+                        },
+                        "stretchMode": {
+                          "type": "Enum",
+                          "data": "Fit",
+                          "options": [
+                            "Fit",
+                            "FitWidth",
+                            "FitHeight",
+                            "Stretch",
+                            "Fill",
+                            "FillAndCut"
+                          ]
+                        },
+                        "filledType": {
+                          "type": "Enum",
+                          "data": "Horizontal",
+                          "options": [
+                            "Horizontal",
+                            "Vertical",
+                            "Radial"
+                          ]
+                        },
+                        "startPoint": {
+                          "type": "Number",
+                          "data": 0
+                        },
+                        "filledRange": {
+                          "type": "Number",
+                          "data": 1
+                        },
+                        "ellipseX": {
+                          "type": "Number",
+                          "data": 1
+                        },
+                        "ellipseY": {
+                          "type": "Number",
+                          "data": 1
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "subCommands": []
+      }
+    },
+    {
+      "actionId": "GetAllAssets",
+      "actionType": "do",
+      "source": "Command",
+      "commands": {
+        "name": "GetAllAssets",
+        "data": {
+          "output": [
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "d6aba73d-4bce-4236-063e-d33abdceb1d7",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "EffectController"
+              },
+              "type": {
+                "type": "String",
+                "data": "ComponentGraph",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Graph\\EffectController.compgraph",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.0.0",
+                "readonly": true
+              },
+              "subAssets": []
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "557af08a-3da0-c839-bf85-12458e7ba954",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "OpacityTween"
+              },
+              "type": {
+                "type": "String",
+                "data": "ComponentGraph",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Graph\\OpacityTween.compgraph",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.0.0",
+                "readonly": true
+              },
+              "subAssets": []
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "11b26e08-3947-bdad-9b3d-03a4268697fb",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "VersioningManager"
+              },
+              "type": {
+                "type": "String",
+                "data": "ComponentGraph",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Graph\\VersioningManager.compgraph",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.0.0",
+                "readonly": true
+              },
+              "subAssets": []
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "1affb6fb-6601-46c4-b4d9-363c359780df",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "reveal_image_custom_map"
+              },
+              "type": {
+                "type": "String",
+                "data": "Material",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Material\\reveal_image_custom_map.mg",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.5.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "_Custom_Sampler2D_1": {
+                "type": "Texture2D",
+                "data": {
+                  "guid": "00000000-0000-0000-0000-000000000021"
+                }
+              },
+              "_Custom_Float": {
+                "type": "Number",
+                "data": 0.4
+              },
+              "_Custom_Float_1": {
+                "type": "Number",
+                "data": 0.1
+              },
+              "_Custom_Sampler2D": {
+                "type": "Texture2D",
+                "data": {
+                  "guid": "00000000-0000-0000-0000-000000000021"
+                }
+              },
+              "depthtest_0": {
+                "type": "Boolean",
+                "data": true
+              },
+              "depthwrite_0": {
+                "type": "Boolean",
+                "data": true
+              },
+              "depthfunction_0": {
+                "type": "Enum",
+                "data": "LessOrEqual",
+                "options": [
+                  "Never",
+                  "Less",
+                  "Equal",
+                  "LessOrEqual",
+                  "Greater",
+                  "NotEqual",
+                  "GreaterOrEqual",
+                  "Always"
+                ]
+              },
+              "colormask_0": {
+                "type": "Number",
+                "data": 15
+              },
+              "cullmode_0": {
+                "type": "Enum",
+                "data": "Back",
+                "options": [
+                  "None",
+                  "Front",
+                  "Back",
+                  "FrontAndBack"
+                ]
+              },
+              "blendmode_0": {
+                "type": "Enum",
+                "data": "NORMAL",
+                "options": [
+                  "DISABLED",
+                  "NORMAL",
+                  "MULTIPLY",
+                  "SCREEN",
+                  "AVERAGE",
+                  "LINEAR_DODGE_HARD",
+                  "ALPHA_PREMULTIPLY",
+                  "GLASS",
+                  "TRANSMISSION",
+                  "COLOR_BURN",
+                  "LINEAR_BURN",
+                  "COLOR_DODGE",
+                  "OVERLAY",
+                  "SOFT_LIGHT",
+                  "HARD_LIGHT",
+                  "VIVID_LIGHT",
+                  "LINEAR_LIGHT",
+                  "PIN_LIGHT",
+                  "HARD_MIX",
+                  "DIFFERENCE",
+                  "EXCLUSION",
+                  "DISSOLVE",
+                  "DARKER_COLOR",
+                  "LIGHTER_COLOR",
+                  "SUBTRACT",
+                  "DIVIDE",
+                  "HUE",
+                  "SATURATION",
+                  "COLOR",
+                  "LUMINOSITY",
+                  "COLORED_GLASS",
+                  "ALPHA_TEST",
+                  "LINEAR_DODGE",
+                  "DARKEN",
+                  "LIGHTEN",
+                  "MULTIPLY_SOFT",
+                  "SCREEN_SOFT",
+                  "AVERAGE_SOFT",
+                  "FROM_SHADER",
+                  "NORMAL_LEGACY",
+                  "TRANSPARENT_LEGACY",
+                  "COLORED_GLASS_LEGACY",
+                  "GLASS_LEGACY",
+                  "DARKEN_LEGACY",
+                  "MULTIPLY_LEGACY",
+                  "COLOR_BURN_LEGACY",
+                  "LIGHTEN_LEGACY",
+                  "SCREEN_LEGACY",
+                  "COLOR_DODGE_LEGACY",
+                  "LINEAR_DODGE_LEGACY",
+                  "OVERLAY_LEGACY",
+                  "SOFT_LIGHT_LEGACY",
+                  "DIFFERENCE_LEGACY",
+                  "EXCLUSION_LEGACY",
+                  "PARTICLE_ADD_LEGACY",
+                  "PARTICLE_NORMAL_LEGACY",
+                  "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                  "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                  "GAN_TRANSPARENT_LEGACY",
+                  "PREMULTIPLY_ALPHA_LEGACY",
+                  "FACEMASK_ADD"
+                ]
+              },
+              "renderQueue_0": {
+                "type": "Number",
+                "data": 3000
+              },
+              "instancecount_0": {
+                "type": "Number",
+                "data": 0
+              },
+              "polygonOffset_0": {
+                "type": "Vector2f",
+                "data": {
+                  "x": 0,
+                  "y": 0
+                }
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "2a8e1350-3bd3-8bfa-c7d0-16414ffc2df2",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "NumberState"
+              },
+              "type": {
+                "type": "String",
+                "data": "VSSubgraph",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Number State\\NumberState.ssubgraph",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.1.0",
+                "readonly": true
+              },
+              "subAssets": []
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "75a368aa-8c31-8e5f-0d05-9d7c7f9d9a1a",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "BUBBLE ASSET"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\BUBBLE ASSET.png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 512
+              },
+              "height": {
+                "type": "Number",
+                "data": 328
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 41134
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "9548e5a6-8fd8-68f0-d3a0-fee0977dce12",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "LOGO_TANG"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\LOGO_TANG.png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 346
+              },
+              "height": {
+                "type": "Number",
+                "data": 287
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 33452
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "9b5a2969-b8d1-0d5d-e30f-8404013f012b",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "ORANGE 1"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\ORANGE 1.png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 400
+              },
+              "height": {
+                "type": "Number",
+                "data": 407
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 62030
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "a315b343-a4e7-4b16-f826-71975da82568",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "ORANGE 2"
+              },
+              "type": {
+                "type": "String",
+                "data": "Texture2D",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\ORANGE 2.png",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.2.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "width": {
+                "type": "Number",
+                "data": 500
+              },
+              "height": {
+                "type": "Number",
+                "data": 446
+              },
+              "artifactFileSize": {
+                "type": "Number",
+                "data": 56622
+              },
+              "assetType": {
+                "type": "String",
+                "data": "PNG"
+              },
+              "compressionType": {
+                "type": "Enum",
+                "data": "Automatic",
+                "options": [
+                  "Automatic",
+                  "Manual",
+                  "None"
+                ]
+              },
+              "compressQuality": {
+                "type": "Enum",
+                "data": "High",
+                "options": [
+                  "High",
+                  "Medium",
+                  "Low"
+                ]
+              },
+              "compressMaxResolution": {
+                "type": "Enum",
+                "data": "Size512",
+                "options": [
+                  "Size1024",
+                  "Size512",
+                  "Size256",
+                  "Size128"
+                ]
+              },
+              "enableMipmap": {
+                "type": "Boolean",
+                "data": false
+              },
+              "filterMin": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMag": {
+                "type": "Enum",
+                "data": "Linear",
+                "options": [
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "filterMipmap": {
+                "type": "Enum",
+                "data": "None",
+                "options": [
+                  "None",
+                  "Nearest",
+                  "Linear"
+                ]
+              },
+              "wrapModeS": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeT": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "wrapModeR": {
+                "type": "Enum",
+                "data": "Repeat",
+                "options": [
+                  "Repeat",
+                  "Clamp",
+                  "Mirror"
+                ]
+              },
+              "premultiplyAlpha": {
+                "type": "Boolean",
+                "data": false
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "1c423d74-da6f-ae90-774d-cc64b3af2c53",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "Portrait Segmentation Texture"
+              },
+              "type": {
+                "type": "String",
+                "data": "SegmentationTexture",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "C:\\Users\\rafi_\\Desktop\\Tang_BE\\Assets\\Textures\\Portrait Segmentation Texture.segTex",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.1.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "segmentationType": {
+                "type": "Number",
+                "data": 0
+              },
+              "invertMask": {
+                "type": "Boolean",
+                "data": true
+              },
+              "smoothness": {
+                "type": "Number",
+                "data": 1
+              },
+              "centerAlign": {
+                "type": "Boolean",
+                "data": false
+              },
+              "headseg_whichface": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 0
+                  }
+                ]
+              },
+              "handseg_whichface": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 0
+                  },
+                  {
+                    "type": "Number",
+                    "data": 1
+                  }
+                ]
+              },
+              "earseg_whichface": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 0
+                  },
+                  {
+                    "type": "Number",
+                    "data": 1
+                  }
+                ]
+              },
+              "lipseg_whichface": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 0
+                  }
+                ]
+              },
+              "petseg_whichface": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 1
+                  }
+                ]
+              },
+              "teethseg_whichface": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 0
+                  }
+                ]
+              },
+              "comp_faceSeg_whichFace": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 0
+                  },
+                  {
+                    "type": "Number",
+                    "data": 1
+                  }
+                ]
+              },
+              "eyeseg_whichface": {
+                "type": "Array",
+                "data": [
+                  {
+                    "type": "Number",
+                    "data": 0
+                  }
+                ]
+              },
+              "attachedMaterialPaths": {
+                "type": "Array",
+                "data": []
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "81a5ba98-5039-6d56-2942-7cdfb12804c6",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "ResItemMaterialOmtl"
+              },
+              "type": {
+                "type": "String",
+                "data": "Material",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.6.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "depthtest_0": {
+                "type": "Boolean",
+                "data": false
+              },
+              "depthwrite_0": {
+                "type": "Boolean",
+                "data": false
+              },
+              "depthfunction_0": {
+                "type": "Enum",
+                "data": "LessOrEqual",
+                "options": [
+                  "Never",
+                  "Less",
+                  "Equal",
+                  "LessOrEqual",
+                  "Greater",
+                  "NotEqual",
+                  "GreaterOrEqual",
+                  "Always"
+                ]
+              },
+              "colormask_0": {
+                "type": "Number",
+                "data": 15
+              },
+              "cullmode_0": {
+                "type": "Enum",
+                "data": "Back",
+                "options": [
+                  "None",
+                  "Front",
+                  "Back",
+                  "FrontAndBack"
+                ]
+              },
+              "blendmode_0": {
+                "type": "Enum",
+                "data": "FROM_SHADER",
+                "options": [
+                  "DISABLED",
+                  "NORMAL",
+                  "MULTIPLY",
+                  "SCREEN",
+                  "AVERAGE",
+                  "LINEAR_DODGE_HARD",
+                  "ALPHA_PREMULTIPLY",
+                  "GLASS",
+                  "TRANSMISSION",
+                  "COLOR_BURN",
+                  "LINEAR_BURN",
+                  "COLOR_DODGE",
+                  "OVERLAY",
+                  "SOFT_LIGHT",
+                  "HARD_LIGHT",
+                  "VIVID_LIGHT",
+                  "LINEAR_LIGHT",
+                  "PIN_LIGHT",
+                  "HARD_MIX",
+                  "DIFFERENCE",
+                  "EXCLUSION",
+                  "DISSOLVE",
+                  "DARKER_COLOR",
+                  "LIGHTER_COLOR",
+                  "SUBTRACT",
+                  "DIVIDE",
+                  "HUE",
+                  "SATURATION",
+                  "COLOR",
+                  "LUMINOSITY",
+                  "COLORED_GLASS",
+                  "ALPHA_TEST",
+                  "LINEAR_DODGE",
+                  "DARKEN",
+                  "LIGHTEN",
+                  "MULTIPLY_SOFT",
+                  "SCREEN_SOFT",
+                  "AVERAGE_SOFT",
+                  "FROM_SHADER",
+                  "NORMAL_LEGACY",
+                  "TRANSPARENT_LEGACY",
+                  "COLORED_GLASS_LEGACY",
+                  "GLASS_LEGACY",
+                  "DARKEN_LEGACY",
+                  "MULTIPLY_LEGACY",
+                  "COLOR_BURN_LEGACY",
+                  "LIGHTEN_LEGACY",
+                  "SCREEN_LEGACY",
+                  "COLOR_DODGE_LEGACY",
+                  "LINEAR_DODGE_LEGACY",
+                  "OVERLAY_LEGACY",
+                  "SOFT_LIGHT_LEGACY",
+                  "DIFFERENCE_LEGACY",
+                  "EXCLUSION_LEGACY",
+                  "PARTICLE_ADD_LEGACY",
+                  "PARTICLE_NORMAL_LEGACY",
+                  "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                  "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                  "GAN_TRANSPARENT_LEGACY",
+                  "PREMULTIPLY_ALPHA_LEGACY",
+                  "FACEMASK_ADD"
+                ]
+              },
+              "renderQueue_0": {
+                "type": "Number",
+                "data": 2400
+              },
+              "instancecount_0": {
+                "type": "Number",
+                "data": 0
+              },
+              "polygonOffset_0": {
+                "type": "Vector2f",
+                "data": {
+                  "x": 0,
+                  "y": 0
+                }
+              }
+            },
+            {
+              "guid": {
+                "type": "Guid",
+                "data": "70668493-873d-a97f-97d3-c3999b76e9b3",
+                "readonly": true
+              },
+              "name": {
+                "type": "String",
+                "data": "ResItemMaterialOmtl"
+              },
+              "type": {
+                "type": "String",
+                "data": "Material",
+                "readonly": true
+              },
+              "filePath": {
+                "type": "String",
+                "data": "",
+                "readonly": true
+              },
+              "version": {
+                "type": "Version",
+                "data": "0.6.0",
+                "readonly": true
+              },
+              "subAssets": [],
+              "depthtest_0": {
+                "type": "Boolean",
+                "data": false
+              },
+              "depthwrite_0": {
+                "type": "Boolean",
+                "data": false
+              },
+              "depthfunction_0": {
+                "type": "Enum",
+                "data": "LessOrEqual",
+                "options": [
+                  "Never",
+                  "Less",
+                  "Equal",
+                  "LessOrEqual",
+                  "Greater",
+                  "NotEqual",
+                  "GreaterOrEqual",
+                  "Always"
+                ]
+              },
+              "colormask_0": {
+                "type": "Number",
+                "data": 15
+              },
+              "cullmode_0": {
+                "type": "Enum",
+                "data": "Back",
+                "options": [
+                  "None",
+                  "Front",
+                  "Back",
+                  "FrontAndBack"
+                ]
+              },
+              "blendmode_0": {
+                "type": "Enum",
+                "data": "FROM_SHADER",
+                "options": [
+                  "DISABLED",
+                  "NORMAL",
+                  "MULTIPLY",
+                  "SCREEN",
+                  "AVERAGE",
+                  "LINEAR_DODGE_HARD",
+                  "ALPHA_PREMULTIPLY",
+                  "GLASS",
+                  "TRANSMISSION",
+                  "COLOR_BURN",
+                  "LINEAR_BURN",
+                  "COLOR_DODGE",
+                  "OVERLAY",
+                  "SOFT_LIGHT",
+                  "HARD_LIGHT",
+                  "VIVID_LIGHT",
+                  "LINEAR_LIGHT",
+                  "PIN_LIGHT",
+                  "HARD_MIX",
+                  "DIFFERENCE",
+                  "EXCLUSION",
+                  "DISSOLVE",
+                  "DARKER_COLOR",
+                  "LIGHTER_COLOR",
+                  "SUBTRACT",
+                  "DIVIDE",
+                  "HUE",
+                  "SATURATION",
+                  "COLOR",
+                  "LUMINOSITY",
+                  "COLORED_GLASS",
+                  "ALPHA_TEST",
+                  "LINEAR_DODGE",
+                  "DARKEN",
+                  "LIGHTEN",
+                  "MULTIPLY_SOFT",
+                  "SCREEN_SOFT",
+                  "AVERAGE_SOFT",
+                  "FROM_SHADER",
+                  "NORMAL_LEGACY",
+                  "TRANSPARENT_LEGACY",
+                  "COLORED_GLASS_LEGACY",
+                  "GLASS_LEGACY",
+                  "DARKEN_LEGACY",
+                  "MULTIPLY_LEGACY",
+                  "COLOR_BURN_LEGACY",
+                  "LIGHTEN_LEGACY",
+                  "SCREEN_LEGACY",
+                  "COLOR_DODGE_LEGACY",
+                  "LINEAR_DODGE_LEGACY",
+                  "OVERLAY_LEGACY",
+                  "SOFT_LIGHT_LEGACY",
+                  "DIFFERENCE_LEGACY",
+                  "EXCLUSION_LEGACY",
+                  "PARTICLE_ADD_LEGACY",
+                  "PARTICLE_NORMAL_LEGACY",
+                  "PARTICLE_PREMULTIPLY_NORMAL_LEGACY",
+                  "PARTICLE_PREMULTIPLY_ADD_LEGACY",
+                  "GAN_TRANSPARENT_LEGACY",
+                  "PREMULTIPLY_ALPHA_LEGACY",
+                  "FACEMASK_ADD"
+                ]
+              },
+              "renderQueue_0": {
+                "type": "Number",
+                "data": 2400
+              },
+              "instancecount_0": {
+                "type": "Number",
+                "data": 0
+              },
+              "polygonOffset_0": {
+                "type": "Vector2f",
+                "data": {
+                  "x": 0,
+                  "y": 0
+                }
+              }
+            }
+          ]
+        },
+        "subCommands": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "75a368aa-8c31-8e5f-0d05-9d7c7f9d9a1a",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "BUBBLE ASSET",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\WeSendit\\BUBBLE ASSET.png",
+    "references": []
+  }
+]

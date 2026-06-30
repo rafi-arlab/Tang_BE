@@ -1,7 +1,7 @@
 {
   "name": "",
-  "lastModified": "Mon, 15 Jun 2026 08:45:17 GMT",
-  "version": "5.11.1",
+  "lastModified": "Tue, 30 Jun 2026 14:22:10 GMT",
+  "version": "5.12.0",
   "renderNames": {
     "0": "Default Layer",
     "1": "Live Only Layer",
@@ -68,9 +68,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 17362350929,
-  "durationCreation": 22902844,
-  "durationBackground": 5250896,
+  "durationToCreate": 18678563858,
+  "durationCreation": 67454693,
+  "durationBackground": 37818437,
   "effectHint": "",
   "templateID": "templateID_none",
   "overwriteBuiltinGAN": 1,
@@ -95,7 +95,9 @@
   },
   "fromNewUserGuide": false,
   "soundStartTime": 0,
-  "selectedIdList": [],
+  "selectedIdList": [
+    "amz:Guid(4631195096585020331, 4634827346867491223)"
+  ],
   "lastSceneView": 0,
   "effectSize": 1783905,
   "effectPackagePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\submit\\package\\effect.zip",
@@ -106,5 +108,5 @@
   },
   "autoResetEffect": false,
   "soundSelectedDuration": 0,
-  "preUpgradeVersion": "5.11.1"
+  "preUpgradeVersion": "5.12.0"
 }

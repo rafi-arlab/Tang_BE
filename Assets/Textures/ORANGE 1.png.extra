@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "9b5a2969-b8d1-0d5d-e30f-8404013f012b",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "ORANGE 1",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\WeSendit\\ORANGE 1.png",
+    "references": []
+  }
+]

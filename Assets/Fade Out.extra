@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "b8824f8f-7dcd-8329-00be-6d34f91112bb",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Fade Out",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

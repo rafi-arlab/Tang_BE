@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "9e33b23b-887e-de86-00f6-faf142523935",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "hint (2)",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\hint (1).png",
+    "references": []
+  }
+]
