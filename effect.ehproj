@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "lastModified": "Tue, 30 Jun 2026 14:22:10 GMT",
+  "name": "Untitled",
+  "lastModified": "Wed, 01 Jul 2026 10:09:19 GMT",
   "version": "5.12.0",
   "renderNames": {
     "0": "Default Layer",
@@ -68,9 +68,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 18678563858,
-  "durationCreation": 67454693,
-  "durationBackground": 37818437,
+  "durationToCreate": 18749792197,
+  "durationCreation": 78043151,
+  "durationBackground": 40377965,
   "effectHint": "",
   "templateID": "templateID_none",
   "overwriteBuiltinGAN": 1,
@@ -88,15 +88,15 @@
   "projectID": "5e3899b5-5137-d582-e941-41f5b9004ef1",
   "isNewCreatedProject": true,
   "LastVideoInput": {
-    "type": "preview_face",
-    "name": "preview_face_idle||1",
+    "type": "preview_camera",
+    "name": "ASUS FHD webcam",
     "index": 0,
-    "resourceUrl": "./BuiltinResource/preview/video/preview_face/idle/1person_faceidle_1.mp4"
+    "resourceUrl": ""
   },
   "fromNewUserGuide": false,
   "soundStartTime": 0,
   "selectedIdList": [
-    "amz:Guid(4631195096585020331, 4634827346867491223)"
+    "amz:Guid(5360568370710606108, 10818552525381375400)"
   ],
   "lastSceneView": 0,
   "effectSize": 1783905,
