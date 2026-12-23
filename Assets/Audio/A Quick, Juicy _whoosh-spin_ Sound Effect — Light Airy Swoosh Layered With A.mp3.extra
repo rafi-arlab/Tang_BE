@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "4734c51b-ce29-205c-fd8e-d609fa693942",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "A Quick, Juicy _whoosh-spin_ Sound Effect — Light Airy Swoosh Layered With A",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\A Quick, Juicy _whoosh-spin_ Sound Effect — Light Airy Swoosh Layered With A.mp3",
+    "references": []
+  }
+]

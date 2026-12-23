@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "8a3f5109-7a94-c542-19c7-d0714fca997c",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Bool State",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

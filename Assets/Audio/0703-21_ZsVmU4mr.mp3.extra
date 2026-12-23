@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "0d8e363c-6dcc-f71f-40c1-f973706af866",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "0703-21_ZsVmU4mr",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\0703-21_ZsVmU4mr.mp3",
+    "references": []
+  }
+]

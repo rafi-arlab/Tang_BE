@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "8b8ba0bb-071d-e0a6-f353-1881b87efdc3",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "0703-21_Uy7bA1b5",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\0703-21_Uy7bA1b5.mp3",
+    "references": []
+  }
+]

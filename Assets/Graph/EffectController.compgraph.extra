@@ -17,8 +17,16 @@
     "resourceFilePath": "C:\\Users\\User\\AppData\\Local\\Effect House\\Resources\\BuiltinResource\\ScriptGraph\\BuiltinAsset\\Custom Component.compgraph",
     "references": [
       {
-        "guid": "dbd42476-f30b-1259-cf04-366f9704cc53",
+        "guid": "14b0488a-9562-bf6e-361d-a5e2ad1aafd8",
         "propertyName": "ComponentGraphReference_0"
+      },
+      {
+        "guid": "e2fb85a1-6061-3b28-d4cb-ae2e279ea29e",
+        "propertyName": "ComponentGraphReference_1"
+      },
+      {
+        "guid": "159dac5c-c7e8-22b1-9f6f-6bc5db88d833",
+        "propertyName": "ComponentGraphReference_2"
       }
     ]
   }

@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "48ff6bbe-07c6-d571-d496-19266eb6e34a",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "0703-21_YScLVqmE",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\0703-21_YScLVqmE.mp3",
+    "references": []
+  }
+]

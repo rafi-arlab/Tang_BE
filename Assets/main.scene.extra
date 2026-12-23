@@ -848,144 +848,6 @@
   },
   {
     "guid": {
-      "a": "0e55ca58-81d3-8a35-c5d1-770520cbc50e",
-      "b": ""
-    },
-    "objGuid": "Guid(5267994770784665164, 9431069614589145771)",
-    "extraType": "Entity",
-    "name": "Screen Image",
-    "version": "0.1.0",
-    "rttiType": "SceneObject",
-    "expanded": true,
-    "type": "none",
-    "isAnimatorBound": false,
-    "modelGUID": "",
-    "createdEffectNodeKey": "effect_node_2D_foreground",
-    "disableSelection": false,
-    "hiddenInHierarchy": false,
-    "editorTags": []
-  },
-  {
-    "guid": {
-      "a": "c129f45e-16a7-e26e-373d-4b5af6d385b1",
-      "b": ""
-    },
-    "objGuid": "Guid(4839028463893436695, 15924864773391664523)",
-    "extraType": "ScreenTransform",
-    "name": "Screen Transform",
-    "version": "0.1.0",
-    "rttiType": "ScreenTransform",
-    "editable": true,
-    "_lazyUpgrateVersion": "0.1.0",
-    "extendedInfo": {
-      "isVisibleInInspector": true,
-      "expanded": true
-    },
-    "horizontalConstraint": 2,
-    "verticalConstraint": 2,
-    "linkageScale": 0,
-    "linkageSize": 1
-  },
-  {
-    "guid": {
-      "a": "d24c5c08-e2e9-2cca-1167-fbea391b83eb",
-      "b": ""
-    },
-    "objGuid": "Guid(5115223258214288688, 5630060168852815024)",
-    "extraType": "Image",
-    "name": "Image",
-    "version": "0.1.0",
-    "rttiType": "Image",
-    "editable": true,
-    "_lazyUpgrateVersion": "0.1.0",
-    "extendedInfo": {
-      "isVisibleInInspector": true,
-      "expanded": true
-    },
-    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
-    "segBlendMode": "Normal_v2",
-    "segRadius": 0.5,
-    "segSoftness": 0.5,
-    "blendMode": "Normal",
-    "drawMode": "Normal",
-    "filledType": 0,
-    "startPoint": 0,
-    "filledRange": 1,
-    "ellipseX": 1,
-    "ellipseY": 1,
-    "alphaNOPM": true
-  },
-  {
-    "guid": {
-      "a": "7d6e6ee0-857b-bb84-3320-5a3d7f0f672c",
-      "b": ""
-    },
-    "objGuid": "Guid(4631195096585020331, 4634827346867491223)",
-    "extraType": "Entity",
-    "name": "hint",
-    "version": "0.1.0",
-    "rttiType": "SceneObject",
-    "expanded": true,
-    "type": "none",
-    "isAnimatorBound": false,
-    "modelGUID": "",
-    "createdEffectNodeKey": "effect_node_2D_foreground",
-    "disableSelection": false,
-    "hiddenInHierarchy": false,
-    "editorTags": []
-  },
-  {
-    "guid": {
-      "a": "004329ef-a9c7-e124-0edb-4a2a01079185",
-      "b": ""
-    },
-    "objGuid": "Guid(4663905556519916275, 8746365069435483837)",
-    "extraType": "ScreenTransform",
-    "name": "Screen Transform",
-    "version": "0.1.0",
-    "rttiType": "ScreenTransform",
-    "editable": true,
-    "_lazyUpgrateVersion": "0.1.0",
-    "extendedInfo": {
-      "isVisibleInInspector": true,
-      "expanded": true
-    },
-    "horizontalConstraint": 2,
-    "verticalConstraint": 2,
-    "linkageScale": 0,
-    "linkageSize": 1
-  },
-  {
-    "guid": {
-      "a": "17009076-2c8f-0a3e-ec28-2886e7471db0",
-      "b": ""
-    },
-    "objGuid": "Guid(5628953697895757559, 1306335496086762625)",
-    "extraType": "Image",
-    "name": "Image",
-    "version": "0.1.0",
-    "rttiType": "Image",
-    "editable": true,
-    "_lazyUpgrateVersion": "0.1.0",
-    "extendedInfo": {
-      "isVisibleInInspector": true,
-      "expanded": true
-    },
-    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
-    "segBlendMode": "Normal_v2",
-    "segRadius": 0.5,
-    "segSoftness": 0.5,
-    "blendMode": "Normal",
-    "drawMode": "Normal",
-    "filledType": 0,
-    "startPoint": 0,
-    "filledRange": 1,
-    "ellipseX": 1,
-    "ellipseY": 1,
-    "alphaNOPM": true
-  },
-  {
-    "guid": {
       "a": "ed815606-c2a1-c3a7-2cc2-78fa23379083",
       "b": ""
     },
@@ -1302,66 +1164,43 @@
   },
   {
     "guid": {
-      "a": "8effe795-20ac-1cf2-3f30-d145d2646229",
+      "a": "99aeece1-e848-220a-60c2-6ad86b1efbe6",
       "b": ""
     },
-    "objGuid": "Guid(4617807426410509770, 12202469631552471966)",
+    "objGuid": "Guid(4863459046791933551, 2721479484272203437)",
     "extraType": "Entity",
-    "name": "Orthographic Foreground",
+    "name": "2D Scene Object",
     "version": "0.1.0",
     "rttiType": "SceneObject",
     "expanded": true,
     "type": "none",
     "isAnimatorBound": false,
     "modelGUID": "",
-    "createdEffectNodeKey": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
     "disableSelection": false,
     "hiddenInHierarchy": false,
     "editorTags": []
   },
   {
     "guid": {
-      "a": "0d6042ad-883a-3ff9-6998-7d5738e60f9a",
+      "a": "616ce479-c7c1-ba79-13ea-c015c7b30f2e",
       "b": ""
     },
-    "objGuid": "Guid(5545747233812479778, 4556576878454754194)",
-    "extraType": "Transform",
-    "name": "Transform",
+    "objGuid": "Guid(4904469576609707838, 6599446262995608251)",
+    "extraType": "ScreenTransform",
+    "name": "Screen Transform",
     "version": "0.1.0",
-    "rttiType": "Transform",
+    "rttiType": "ScreenTransform",
     "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
+    "_lazyUpgrateVersion": "0.1.0",
     "extendedInfo": {
       "isVisibleInInspector": true,
       "expanded": true
     },
-    "eulerAngle": [
-      0,
-      0,
-      0
-    ],
-    "linkage": 0
-  },
-  {
-    "guid": {
-      "a": "d989c0db-be42-a921-49b8-3c819fef721f",
-      "b": ""
-    },
-    "objGuid": "Guid(5593891602802592458, 1930989504282483859)",
-    "extraType": "EffectNode",
-    "name": "Render Group",
-    "version": "0.1.0",
-    "rttiType": "EffectNode",
-    "editable": true,
-    "_lazyUpgrateVersion": "0.0.0",
-    "extendedInfo": {
-      "isVisibleInInspector": true,
-      "expanded": true
-    },
-    "type": 6,
-    "sortMethod": 1,
-    "enableInputTexture": false,
-    "inputTexture": "00000000-0000-0000-0000-00000000004b"
+    "horizontalConstraint": 2,
+    "verticalConstraint": 2,
+    "linkageScale": 0,
+    "linkageSize": 0
   },
   {
     "guid": {
@@ -1431,5 +1270,137 @@
     "ellipseX": 1,
     "ellipseY": 1,
     "alphaNOPM": true
+  },
+  {
+    "guid": {
+      "a": "0e55ca58-81d3-8a35-c5d1-770520cbc50e",
+      "b": ""
+    },
+    "objGuid": "Guid(5267994770784665164, 9431069614589145771)",
+    "extraType": "Entity",
+    "name": "Screen Image",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "effect_node_2D_foreground",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "c129f45e-16a7-e26e-373d-4b5af6d385b1",
+      "b": ""
+    },
+    "objGuid": "Guid(4839028463893436695, 15924864773391664523)",
+    "extraType": "ScreenTransform",
+    "name": "Screen Transform",
+    "version": "0.1.0",
+    "rttiType": "ScreenTransform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "horizontalConstraint": 2,
+    "verticalConstraint": 2,
+    "linkageScale": 0,
+    "linkageSize": 1
+  },
+  {
+    "guid": {
+      "a": "d24c5c08-e2e9-2cca-1167-fbea391b83eb",
+      "b": ""
+    },
+    "objGuid": "Guid(5115223258214288688, 5630060168852815024)",
+    "extraType": "Image",
+    "name": "Image",
+    "version": "0.1.0",
+    "rttiType": "Image",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.1.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+    "segBlendMode": "Normal_v2",
+    "segRadius": 0.5,
+    "segSoftness": 0.5,
+    "blendMode": "Normal",
+    "drawMode": "Normal",
+    "filledType": 0,
+    "startPoint": 0,
+    "filledRange": 1,
+    "ellipseX": 1,
+    "ellipseY": 1,
+    "alphaNOPM": true
+  },
+  {
+    "guid": {
+      "a": "8effe795-20ac-1cf2-3f30-d145d2646229",
+      "b": ""
+    },
+    "objGuid": "Guid(4617807426410509770, 12202469631552471966)",
+    "extraType": "Entity",
+    "name": "Orthographic Foreground",
+    "version": "0.1.0",
+    "rttiType": "SceneObject",
+    "expanded": true,
+    "type": "none",
+    "isAnimatorBound": false,
+    "modelGUID": "",
+    "createdEffectNodeKey": "",
+    "disableSelection": false,
+    "hiddenInHierarchy": false,
+    "editorTags": []
+  },
+  {
+    "guid": {
+      "a": "0d6042ad-883a-3ff9-6998-7d5738e60f9a",
+      "b": ""
+    },
+    "objGuid": "Guid(5545747233812479778, 4556576878454754194)",
+    "extraType": "Transform",
+    "name": "Transform",
+    "version": "0.1.0",
+    "rttiType": "Transform",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "eulerAngle": [
+      0,
+      0,
+      0
+    ],
+    "linkage": 0
+  },
+  {
+    "guid": {
+      "a": "d989c0db-be42-a921-49b8-3c819fef721f",
+      "b": ""
+    },
+    "objGuid": "Guid(5593891602802592458, 1930989504282483859)",
+    "extraType": "EffectNode",
+    "name": "Render Group",
+    "version": "0.1.0",
+    "rttiType": "EffectNode",
+    "editable": true,
+    "_lazyUpgrateVersion": "0.0.0",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "expanded": true
+    },
+    "type": 6,
+    "sortMethod": 1,
+    "enableInputTexture": false,
+    "inputTexture": "00000000-0000-0000-0000-00000000004b"
   }
 ]

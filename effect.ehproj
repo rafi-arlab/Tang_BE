@@ -1,6 +1,6 @@
 {
   "name": "Untitled",
-  "lastModified": "Wed, 01 Jul 2026 10:09:19 GMT",
+  "lastModified": "Wed, 08 Jul 2026 13:18:07 GMT",
   "version": "5.12.0",
   "renderNames": {
     "0": "Default Layer",
@@ -68,9 +68,9 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 18749792197,
-  "durationCreation": 78043151,
-  "durationBackground": 40377965,
+  "durationToCreate": 19365920547,
+  "durationCreation": 145408861,
+  "durationBackground": 83289708,
   "effectHint": "",
   "templateID": "templateID_none",
   "overwriteBuiltinGAN": 1,
@@ -88,10 +88,10 @@
   "projectID": "5e3899b5-5137-d582-e941-41f5b9004ef1",
   "isNewCreatedProject": true,
   "LastVideoInput": {
-    "type": "preview_camera",
-    "name": "ASUS FHD webcam",
+    "type": "preview_face",
+    "name": "preview_face_idle||1",
     "index": 0,
-    "resourceUrl": ""
+    "resourceUrl": "./BuiltinResource/preview/video/preview_face/idle/1person_faceidle_1.mp4"
   },
   "fromNewUserGuide": false,
   "soundStartTime": 0,
@@ -99,14 +99,26 @@
     "amz:Guid(5360568370710606108, 10818552525381375400)"
   ],
   "lastSceneView": 0,
-  "effectSize": 1783905,
-  "effectPackagePath": "C:\\Users\\User\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\submit\\package\\effect.zip",
+  "effectSize": 1480223,
+  "effectPackagePath": "C:\\Users\\rafi_\\AppData\\Roaming\\EffectHouse\\Instances\\Instance1\\Submit\\package\\effect.zip",
   "perfTested": true,
   "effectUploadResult": {
-    "uri": "/obj/tiktok-effect-public-us/effects/effect/nLjGUxuYY5VdfcY34KPwN6_38cf6755bc7b91996f2b2d234f934455",
-    "url": "https://lf16-effect.tiktokcdn.com/obj/tiktok-effect-public-us/effects/effect/nLjGUxuYY5VdfcY34KPwN6_38cf6755bc7b91996f2b2d234f934455"
+    "uri": "/obj/tiktok-effect-public-us/effects/effect/bL8DFDNQEBPy7jTTGa5Cm9_b49a8594466aa9da4a54bd485ace7e47",
+    "url": "https://lf16-effect.tiktokcdn.com//obj/tiktok-effect-public-us/effects/effect/bL8DFDNQEBPy7jTTGa5Cm9_b49a8594466aa9da4a54bd485ace7e47"
   },
   "autoResetEffect": false,
   "soundSelectedDuration": 0,
-  "preUpgradeVersion": "5.12.0"
+  "preUpgradeVersion": "5.12.0",
+  "exportPerformance": {
+    "zipDuration": 370,
+    "effectPackageDumpDuration": 241,
+    "beforeExportDuration": 996,
+    "beforeExportingAmazingSceneDuration": 942,
+    "onExportDuration": 220,
+    "onExportSaveAssetsDuration": 54,
+    "afterExportDuration": 1,
+    "ioDuration": 262,
+    "vfxReplaceGuidDuration": 0,
+    "writeConfigFilesDuration": 119
+  }
 }

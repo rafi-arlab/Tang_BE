@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "159dac5c-c7e8-22b1-9f6f-6bc5db88d833",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "0703-21-ysclvqme_okHRsXkL",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\0703-21-ysclvqme_okHRsXkL.mp3",
+    "references": []
+  }
+]

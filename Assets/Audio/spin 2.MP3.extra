@@ -1,0 +1,22 @@
+[
+  {
+    "guid": {
+      "a": "9209b6ff-7128-ee06-9ca0-1c96d2883497",
+      "b": ""
+    },
+    "extraType": "ResItemMP3",
+    "name": "spin 2",
+    "version": "0.1.0",
+    "rttiType": "AudioAsset",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "mccState": "SUCCESS",
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\rafi_\\Downloads\\spin 2.MP3",
+    "references": []
+  }
+]
